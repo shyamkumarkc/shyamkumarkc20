@@ -3,356 +3,127 @@
 <html lang="ne">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>राजस्व क्याल्कुलेटर | SHYAM KUMAR K.C.</title>
-
-<meta name="description" content="नेपाल जग्गा रजिष्ट्रेशन राजस्व क्याल्कुलेटर। जग्गा कारोबारको राजस्व विवरण अनुमान गर्नुहोस्।">
-
-<link rel="canonical" href="https://shyamkumarkc20.com.np/tools/rajaswocalculator.html">
+<meta name="description" content="जग्गा रजिष्ट्रेशन राजस्व तथा करको अनुमानित गणना गर्ने उपकरण।">
 
 <style>
 :root {
   --primary:#14532d;
-  --secondary:#19804b;
-  --background:#f4f7f5;
+  --green:#19804b;
+  --bg:#f4f7f5;
   --border:#e0e7e2;
   --text:#26352b;
   --muted:#718078;
 }
-
-* {
-  box-sizing:border-box;
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:"Noto Sans Devanagari",Arial,sans-serif
 }
-
-body {
-  margin:0;
-  background:var(--background);
-  color:var(--text);
-  font-family:"Noto Sans Devanagari",Arial,sans-serif;
-}
-
-.container {
-  max-width:1150px;
-  margin:25px auto;
-  padding:15px;
-}
-
-/* Header */
-
-.hero {
+.container{max-width:1150px;margin:25px auto;padding:15px}
+.hero{
   background:linear-gradient(120deg,#104529,#23804a);
-  color:white;
-  padding:27px;
-  border-radius:13px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  margin-bottom:22px;
+  color:white;padding:26px;border-radius:13px;
+  margin-bottom:22px;display:flex;
+  justify-content:space-between;align-items:center
 }
-
-.hero small {
-  letter-spacing:1.5px;
-  opacity:.8;
+.hero small{letter-spacing:1px;opacity:.8}
+.hero h1{margin:10px 0;font-size:26px}
+.hero p{margin:0;font-size:13px}
+.hero-icon{font-size:40px}
+.layout{
+  display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,.8fr);
+  gap:20px;align-items:start
 }
-
-.hero h1 {
-  margin:10px 0;
-  font-size:27px;
+.form-card,.result-card{
+  background:white;border:1px solid var(--border);
+  border-radius:12px;padding:22px
 }
-
-.hero p {
-  margin:0;
-  font-size:14px;
-  opacity:.9;
-}
-
-.hero-icon {
-  font-size:45px;
-  opacity:.7;
-}
-
-/* Layout */
-
-.layout {
-  display:grid;
-  grid-template-columns:minmax(0,1.6fr) minmax(280px,.8fr);
-  gap:20px;
-  align-items:start;
-}
-
-.form-card,.result-card {
-  background:white;
-  border:1px solid var(--border);
-  border-radius:12px;
-  padding:22px;
-}
-
-/* Section */
-
-.section-title {
-  display:flex;
-  align-items:center;
-  gap:12px;
+.section-title{
+  display:flex;align-items:center;gap:12px;
   border-bottom:1px solid var(--border);
-  padding-bottom:13px;
-  margin:5px 0 22px;
+  padding-bottom:13px;margin:5px 0 22px
 }
-
-.section-title:not(:first-child) {
-  margin-top:30px;
+.section-title:not(:first-child){margin-top:30px}
+.section-title span{
+  background:#eaf4ed;color:var(--primary);
+  padding:7px 10px;border-radius:6px;font-size:12px
 }
-
-.section-number {
-  background:#eaf4ed;
-  color:var(--primary);
-  border-radius:6px;
-  padding:7px 10px;
-  font-size:12px;
-  font-weight:bold;
+.section-title h2{margin:0;font-size:16px}
+.grid{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px 15px
 }
-
-.section-title h2 {
-  margin:0;
-  font-size:16px;
+.field{min-width:0}
+.full{grid-column:1/-1}
+.field label{
+  display:block;font-size:13px;font-weight:600;margin-bottom:8px
 }
-
-/* Form */
-
-.grid {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:19px 15px;
+.field input:not([type=radio]),.field select{
+  width:100%;height:44px;padding:10px;
+  border:1px solid #d8e1da;border-radius:7px;
+  background:white;font-family:inherit;font-size:13px
 }
-
-.field {
-  min-width:0;
+.field input:focus,.field select:focus{
+  outline:2px solid #19804b25;border-color:var(--green)
 }
-
-.full {
-  grid-column:1/-1;
+.radio-group{display:flex;gap:20px;flex-wrap:wrap}
+.radio-group label{
+  display:flex;align-items:center;gap:7px;font-weight:normal
 }
-
-.field label {
-  display:block;
-  font-size:13px;
-  font-weight:600;
-  margin-bottom:9px;
+.radio-group input{accent-color:var(--primary)}
+.result-card{position:sticky;top:15px}
+.result-heading{
+  border-bottom:1px solid var(--border);padding-bottom:16px
 }
-
-.field input:not([type=radio]),
-.field select {
-  width:100%;
-  height:44px;
-  padding:10px 12px;
-  border:1px solid #d8e1da;
-  border-radius:7px;
-  background:white;
-  font-family:inherit;
-  font-size:13px;
-  outline:none;
+.result-heading small{color:var(--muted);font-size:10px;letter-spacing:1px}
+.result-heading h2{color:var(--primary);font-size:20px;margin:8px 0 0}
+.result-item{
+  display:flex;justify-content:space-between;gap:10px;
+  padding:15px 0;border-bottom:1px solid #edf0ed;font-size:13px
 }
-
-.field input:focus,
-.field select:focus {
-  border-color:var(--secondary);
-  box-shadow:0 0 0 3px #19804b15;
+.result-item strong{white-space:nowrap;font-variant-numeric:tabular-nums}
+.total{
+  background:var(--primary);color:white;
+  padding:18px;border-radius:9px;margin-top:16px
 }
-
-.field select:disabled {
-  background:#f2f4f2;
+.total span{font-size:13px}
+.total strong{display:block;font-size:25px;margin-top:9px}
+.notice{
+  padding:12px;background:#fff8e8;border:1px solid #f0dfb6;
+  color:#795c22;border-radius:7px;font-size:11px;
+  line-height:1.8;margin-top:15px
 }
-
-.radio-group {
-  display:flex;
-  gap:22px;
-  flex-wrap:wrap;
-  align-items:center;
-  min-height:40px;
+.actions{display:flex;gap:10px;justify-content:flex-end;margin-top:28px}
+button{
+  border:0;border-radius:7px;padding:12px 20px;
+  font-family:inherit;font-weight:bold;cursor:pointer
 }
-
-.radio-group label {
-  display:flex;
-  gap:7px;
-  align-items:center;
-  font-weight:normal;
-  margin:0;
-  cursor:pointer;
+.reset{background:#edf1ee;color:#33443a}
+.print{background:var(--primary);color:white}
+button:hover{opacity:.9}
+.status{font-size:12px;margin-top:12px;color:var(--muted)}
+@media(max-width:800px){
+  .layout{grid-template-columns:1fr}
+  .result-card{position:static}
 }
-
-.radio-group input {
-  accent-color:var(--primary);
+@media(max-width:500px){
+  .container{padding:10px;margin:10px auto}
+  .hero{padding:19px 15px}
+  .hero h1{font-size:21px}
+  .hero-icon{font-size:30px}
+  .form-card,.result-card{padding:15px}
+  .grid{grid-template-columns:1fr}
+  .full{grid-column:auto}
+  .actions button{flex:1;padding:11px 8px}
 }
-
-/* Results */
-
-.result-card {
-  position:sticky;
-  top:15px;
-}
-
-.result-heading {
-  border-bottom:1px solid var(--border);
-  padding-bottom:17px;
-}
-
-.result-heading small {
-  color:var(--muted);
-  font-size:10px;
-  letter-spacing:1.3px;
-}
-
-.result-heading h2 {
-  color:var(--primary);
-  font-size:20px;
-  margin:8px 0 0;
-}
-
-.result-item {
-  display:flex;
-  justify-content:space-between;
-  gap:10px;
-  padding:15px 0;
-  border-bottom:1px solid #edf0ed;
-  font-size:13px;
-}
-
-.result-item strong {
-  white-space:nowrap;
-  font-variant-numeric:tabular-nums;
-}
-
-.total {
-  background:var(--primary);
-  color:white;
-  padding:19px;
-  border-radius:9px;
-  margin-top:15px;
-}
-
-.total span {
-  font-size:13px;
-}
-
-.total strong {
-  display:block;
-  font-size:25px;
-  margin-top:9px;
-}
-
-.notice {
-  background:#fff8e8;
-  border:1px solid #f0dfb6;
-  color:#795c22;
-  padding:12px;
-  border-radius:7px;
-  font-size:11px;
-  line-height:1.8;
-  margin-top:15px;
-}
-
-/* Buttons */
-
-.actions {
-  display:flex;
-  gap:10px;
-  justify-content:flex-end;
-  margin-top:30px;
-}
-
-button {
-  padding:12px 20px;
-  border:0;
-  border-radius:7px;
-  font-family:inherit;
-  font-weight:600;
-  cursor:pointer;
-}
-
-.reset {
-  background:#edf1ee;
-  color:#33443a;
-}
-
-.print {
-  background:var(--primary);
-  color:white;
-}
-
-button:hover {
-  opacity:.9;
-}
-
-/* Responsive */
-
-@media(max-width:800px) {
-  .layout {
-    grid-template-columns:1fr;
-  }
-
-  .result-card {
-    position:static;
-  }
-}
-
-@media(max-width:500px) {
-  .container {
-    padding:10px;
-    margin:10px auto;
-  }
-
-  .hero {
-    padding:20px 16px;
-  }
-
-  .hero h1 {
-    font-size:22px;
-  }
-
-  .hero-icon {
-    font-size:30px;
-  }
-
-  .form-card,.result-card {
-    padding:16px;
-  }
-
-  .grid {
-    grid-template-columns:1fr;
-  }
-
-  .full {
-    grid-column:auto;
-  }
-
-  .actions button {
-    flex:1;
-    padding:11px 8px;
-  }
-}
-
-@media print {
-  body {
-    background:white;
-  }
-
-  #header,#footer,.actions {
-    display:none!important;
-  }
-
-  .container {
-    margin:0;
-    max-width:100%;
-  }
-
-  .layout {
-    display:block;
-  }
-
-  .result-card {
-    margin-top:20px;
-    position:static;
-  }
+@media print{
+  #header,#footer,.actions{display:none!important}
+  body{background:white}
+  .container{margin:0;max-width:100%}
+  .layout{display:block}
+  .result-card{margin-top:20px;position:static}
 }
 </style>
 </head>
@@ -363,485 +134,383 @@ button:hover {
 
 <main class="container">
 
-  <section class="hero">
-    <div>
-      <small>NEPAL LAND REVENUE CALCULATOR</small>
-      <h1>राजस्व क्याल्कुलेटर</h1>
-      <p>जग्गा रजिष्ट्रेशन तथा राजस्व गणना उपकरण</p>
-    </div>
-    <div class="hero-icon">रु.</div>
-  </section>
-
-  <div class="layout">
-
-    <!-- INPUT FORM -->
-
-    <section class="form-card">
-
-      <div class="section-title">
-        <span class="section-number">01</span>
-        <h2>स्थान तथा कारोबार विवरण</h2>
-      </div>
-
-      <div class="grid">
-
-        <div class="field">
-          <label>प्रदेश छान्नुहोस्</label>
-          <select id="province">
-            <option value="">प्रदेश चयन गर्नुहोस्</option>
-          </select>
-        </div>
-
-        <div class="field">
-          <label>स्थानीय तह</label>
-          <select id="local" disabled>
-            <option value="">स्थानीय तह चयन गर्नुहोस्</option>
-          </select>
-        </div>
-
-        <div class="field full">
-          <label>कारोबार शीर्षक</label>
-          <input id="transaction" list="transactions"
-                 placeholder="कारोबार खोज्नुहोस्...">
-          <datalist id="transactions"></datalist>
-        </div>
-
-      </div>
-
-      <div class="section-title">
-        <span class="section-number">02</span>
-        <h2>कारोबारको थप विवरण</h2>
-      </div>
-
-      <div class="grid">
-
-        <div class="field full">
-          <label>नाता / पुस्ता</label>
-          <div class="radio-group">
-            <label>
-              <input type="radio" name="relation" value="inside" checked>
-              तीन पुस्ता भित्र
-            </label>
-            <label>
-              <input type="radio" name="relation" value="outside">
-              तीन पुस्ता बाहिर
-            </label>
-          </div>
-        </div>
-
-        <div class="field full">
-          <label>क्षेत्रफल प्रकार</label>
-          <div class="radio-group">
-            <label>
-              <input type="radio" name="areaType" value="different" checked>
-              क्षेत्रफल फरक
-            </label>
-            <label>
-              <input type="radio" name="areaType" value="equal">
-              क्षेत्रफल बराबर
-            </label>
-          </div>
-        </div>
-
-        <div class="field">
-          <label>क्षेत्रफल मापन इकाई</label>
-          <select id="unit"></select>
-        </div>
-
-        <div class="field">
-          <label>जम्मा जग्गाधनी संख्या</label>
-          <input type="number" id="owners" min="1" value="1">
-        </div>
-
-        <div class="field">
-          <label>थैली अङ्क (रु.)</label>
-          <input type="number" id="amount" min="0"
-                 placeholder="रकम प्रविष्ट गर्नुहोस्">
-        </div>
-
-        <div class="field">
-          <label>स्वामित्व अवधि</label>
-          <select id="ownership"></select>
-        </div>
-
-        <div class="field full">
-          <label>रजिष्ट्रेशन दस्तुरमा छुट</label>
-          <div class="radio-group">
-            <label>
-              <input type="radio" name="discount" value="yes">
-              हो
-            </label>
-            <label>
-              <input type="radio" name="discount" value="no" checked>
-              होइन
-            </label>
-          </div>
-        </div>
-
-        <div class="field">
-          <label>छुट प्रकार</label>
-          <select id="discountType"></select>
-        </div>
-
-        <div class="field">
-          <label>छुट पाउने संख्या</label>
-          <input type="number" id="eligible" min="0" value="0">
-        </div>
-
-        <div class="field">
-          <label>जम्मा खरिदकर्ता संख्या</label>
-          <input type="number" id="buyers" min="1" value="1">
-        </div>
-
-      </div>
-
-      <div class="actions">
-        <button class="reset" id="reset">रिसेट गर्नुहोस्</button>
-        <button class="print" id="print">प्रिन्ट गर्नुहोस्</button>
-      </div>
-
-    </section>
-
-    <!-- RESULT PANEL -->
-
-    <aside class="result-card">
-
-      <div class="result-heading">
-        <small>REVENUE CALCULATION</small>
-        <h2>राजस्व विवरण</h2>
-      </div>
-
-      <div class="result-item">
-        <span>रजिष्ट्रेशन दस्तुर</span>
-        <strong id="registration">रु. ०</strong>
-      </div>
-
-      <div class="result-item">
-        <span>लाभकर</span>
-        <strong id="capital">रु. ०</strong>
-      </div>
-
-      <div class="result-item">
-        <span>सेवा शुल्क</span>
-        <strong id="service">रु. ०</strong>
-      </div>
-
-      <div class="result-item">
-        <span>विलम्ब शुल्क</span>
-        <strong id="delay">रु. ०</strong>
-      </div>
-
-      <div class="result-item">
-        <span>रोक्का दस्तुर</span>
-        <strong id="rokka">रु. ०</strong>
-      </div>
-
-      <div class="total">
-        <span>कुल बुझाउनुपर्ने रकम</span>
-        <strong id="grandTotal">रु. ०</strong>
-      </div>
-
-      <div class="notice">
-        सूचना: यो प्रारम्भिक प्रतिकृति हो। आधिकारिक राजस्व दर तथा
-        गणना सूत्रहरू जडान नभएसम्म देखाइएको रकम वास्तविक सरकारी
-        दायित्व होइन।
-      </div>
-
-    </aside>
-
+<section class="hero">
+  <div>
+    <small>NEPAL LAND REVENUE CALCULATOR</small>
+    <h1>राजस्व क्याल्कुलेटर</h1>
+    <p>जग्गा रजिष्ट्रेशन तथा राजस्व गणना उपकरण</p>
   </div>
+  <div class="hero-icon">रु.</div>
+</section>
 
+<div class="layout">
+
+<section class="form-card">
+
+<div class="section-title">
+  <span>01</span><h2>स्थान तथा कारोबार विवरण</h2>
+</div>
+
+<div class="grid">
+
+<div class="field">
+<label>प्रदेश</label>
+<select id="province"></select>
+</div>
+
+<div class="field">
+<label>स्थानीय तह</label>
+<select id="local"></select>
+</div>
+
+<div class="field full">
+<label>कारोबार शीर्षक</label>
+<select id="transaction"></select>
+</div>
+
+<div class="field full">
+<label>नाता / पुस्ता</label>
+<div class="radio-group">
+<label><input type="radio" name="relation" value="inside" checked> तीन पुस्ता भित्र</label>
+<label><input type="radio" name="relation" value="outside"> तीन पुस्ता बाहिर</label>
+</div>
+</div>
+
+<div class="field full">
+<label>क्षेत्रफल प्रकार</label>
+<div class="radio-group">
+<label><input type="radio" name="areaType" value="different" checked> क्षेत्रफल फरक</label>
+<label><input type="radio" name="areaType" value="equal"> क्षेत्रफल बराबर</label>
+</div>
+</div>
+
+<div class="field">
+<label>क्षेत्रफल मापन इकाई</label>
+<select id="unit"></select>
+</div>
+
+<div class="field">
+<label>जम्मा जग्गाधनी संख्या</label>
+<input type="number" id="owners" min="1" value="1">
+</div>
+
+<div class="field">
+<label>थैली अङ्क (रु.)</label>
+<input type="number" id="amount" min="0" placeholder="रकम">
+</div>
+
+<div class="field">
+<label>स्वामित्व अवधि</label>
+<select id="ownership"></select>
+</div>
+
+<div class="field full">
+<label>रजिष्ट्रेशन दस्तुरमा छुट</label>
+<div class="radio-group">
+<label><input type="radio" name="discount" value="yes"> हो</label>
+<label><input type="radio" name="discount" value="no" checked> होइन</label>
+</div>
+</div>
+
+<div class="field">
+<label>छुट प्रकार</label>
+<select id="discountType"></select>
+</div>
+
+<div class="field">
+<label>छुट पाउने संख्या</label>
+<input type="number" id="eligible" min="0" value="0">
+</div>
+
+<div class="field">
+<label>जम्मा खरिदकर्ता संख्या</label>
+<input type="number" id="buyers" min="1" value="1">
+</div>
+
+</div>
+
+<div class="actions">
+<button class="reset" id="reset">रिसेट</button>
+<button class="print" id="print">प्रिन्ट</button>
+</div>
+
+<p class="status" id="status">विवरण प्रविष्ट गर्नुहोस्।</p>
+
+</section>
+
+<aside class="result-card">
+
+<div class="result-heading">
+<small>REVENUE CALCULATION</small>
+<h2>राजस्व विवरण</h2>
+</div>
+
+<div class="result-item">
+<span>रजिष्ट्रेशन दस्तुर</span>
+<strong id="registration">रु. ०</strong>
+</div>
+<div class="result-item">
+<span>लाभकर</span>
+<strong id="capital">रु. ०</strong>
+</div>
+<div class="result-item">
+<span>सेवा शुल्क</span>
+<strong id="service">रु. ०</strong>
+</div>
+<div class="result-item">
+<span>विलम्ब शुल्क</span>
+<strong id="delay">रु. ०</strong>
+</div>
+<div class="result-item">
+<span>रोक्का दस्तुर</span>
+<strong id="rokka">रु. ०</strong>
+</div>
+
+<div class="total">
+<span>कुल बुझाउनुपर्ने रकम</span>
+<strong id="grandTotal">रु. ०</strong>
+</div>
+
+<div class="notice">
+यो प्रदर्शनका लागि तयार गरिएको नमुना गणना हो।
+दरहरू सम्पादन गर्न सकिने छन् तर आधिकारिक सरकारी
+दर तथा कर नियमबाट पुष्टि गरिएका छैनन्।
+</div>
+
+</aside>
+</div>
 </main>
 
 <div id="footer"></div>
 
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-
 <script>
-/* Shared website header and footer */
-if (window.jQuery) {
+if(window.jQuery){
   $('#header').load('/assets/header.html');
   $('#footer').load('/assets/footer.html');
 }
+</script>
 
-/* =====================================
-   INTERNAL JSON DATA
-===================================== */
+<script>
+// ======================================
+// DATA
+// ======================================
 
-const RAJASWO_DATA = {
-  provinces: [
-    "कोशी प्रदेश",
-    "मधेश प्रदेश",
-    "बागमती प्रदेश",
-    "गण्डकी प्रदेश",
-    "लुम्बिनी प्रदेश",
-    "कर्णाली प्रदेश",
-    "सुदूरपश्चिम प्रदेश"
-  ],
+const DATA = {
 
-  localLevels: {
-    "बागमती प्रदेश": [
-      "काठमाडौं महानगरपालिका",
-      "ललितपुर महानगरपालिका",
-      "भरतपुर महानगरपालिका",
-      "हेटौंडा उपमहानगरपालिका",
-      "चौतारा साँगाचोकगढी नगरपालिका"
-    ]
-  },
+provinces:[
+"कोशी प्रदेश","मधेश प्रदेश","बागमती प्रदेश",
+"गण्डकी प्रदेश","लुम्बिनी प्रदेश",
+"कर्णाली प्रदेश","सुदूरपश्चिम प्रदेश"
+],
 
-  transactions: [
-    "राजीनामा",
-    "बकसपत्र",
-    "हालैदेखिको बकसपत्र",
-    "अंशबण्डा",
-    "अंशभरपाई",
-    "नामसारी",
-    "दाखिल खारेज",
-    "सट्टापट्टा",
-    "धितो बन्धक"
-  ],
+localLevels:{
+"कोशी प्रदेश":["विराटनगर महानगरपालिका","इटहरी उपमहानगरपालिका","धरान उपमहानगरपालिका"],
+"मधेश प्रदेश":["जनकपुरधाम उपमहानगरपालिका","वीरगञ्ज महानगरपालिका"],
+"बागमती प्रदेश":["काठमाडौं महानगरपालिका","ललितपुर महानगरपालिका","भरतपुर महानगरपालिका","हेटौंडा उपमहानगरपालिका","चौतारा साँगाचोकगढी नगरपालिका"],
+"गण्डकी प्रदेश":["पोखरा महानगरपालिका","गोरखा नगरपालिका"],
+"लुम्बिनी प्रदेश":["बुटवल उपमहानगरपालिका","नेपालगञ्ज उपमहानगरपालिका"],
+"कर्णाली प्रदेश":["वीरेन्द्रनगर नगरपालिका"],
+"सुदूरपश्चिम प्रदेश":["धनगढी उपमहानगरपालिका","भीमदत्त नगरपालिका"]
+},
 
-  units: [
-    "रोपनी / आना / पैसा / दाम",
-    "बिघा / कठ्ठा / धुर",
-    "वर्ग मिटर"
-  ],
+transactions:[
+"राजीनामा","बकसपत्र","हालैदेखिको बकसपत्र",
+"अंशबण्डा","अंशभरपाई","नामसारी",
+"दाखिल खारेज","सट्टापट्टा","धितो बन्धक"
+],
 
-  ownershipPeriods: [
-    "५ वर्षभन्दा कम",
-    "५ वर्ष वा बढी"
-  ],
+units:[
+"रोपनी / आना / पैसा / दाम",
+"बिघा / कठ्ठा / धुर",
+"वर्ग मिटर"
+],
 
-  discountTypes: [
-    "महिला",
-    "ज्येष्ठ नागरिक",
-    "एकल महिला",
-    "अपाङ्गता भएका व्यक्ति",
-    "अन्य"
-  ],
+ownership:[
+"५ वर्षभन्दा कम","५ वर्ष वा बढी"
+],
 
-  // Demonstration values only.
-  // Replace with verified calculation rules.
-  rates: {
-    registration: 0,
-    capital: 0,
-    service: 0,
-    delay: 0,
-    rokka: 0
-  }
+discounts:[
+"महिला","ज्येष्ठ नागरिक","एकल महिला",
+"अपाङ्गता भएका व्यक्ति","अन्य"
+],
+
+// SAMPLE RATES ONLY - NOT OFFICIAL
+rates:{
+registration:0.03,
+capitalInside:0.05,
+capitalOutside:0.10,
+service:1000,
+delay:0,
+rokka:500,
+discount:0.25
+}
+
 };
 
+// ======================================
+// SELECT POPULATION
+// ======================================
 
-/* =====================================
-   DROPDOWN GENERATOR
-===================================== */
+function populate(id,items,placeholder){
+ const el=document.getElementById(id);
+ el.innerHTML="";
 
-function fillSelect(id, values, placeholder) {
+ const first=document.createElement("option");
+ first.value="";
+ first.textContent=placeholder;
+ el.appendChild(first);
 
-  const select = document.getElementById(id);
-
-  select.innerHTML =
-    `<option value="">${placeholder}</option>`;
-
-  values.forEach(value => {
-
-    const option = document.createElement("option");
-
-    option.value = value;
-    option.textContent = value;
-
-    select.appendChild(option);
-
-  });
+ items.forEach(item=>{
+  const opt=document.createElement("option");
+  opt.value=item;
+  opt.textContent=item;
+  el.appendChild(opt);
+ });
 }
 
+populate("province",DATA.provinces,"प्रदेश चयन गर्नुहोस्");
+populate("transaction",DATA.transactions,"कारोबार चयन गर्नुहोस्");
+populate("unit",DATA.units,"मापन इकाई चयन गर्नुहोस्");
+populate("ownership",DATA.ownership,"स्वामित्व अवधि चयन गर्नुहोस्");
+populate("discountType",DATA.discounts,"छुट प्रकार चयन गर्नुहोस्");
+populate("local",[],"पहिले प्रदेश चयन गर्नुहोस्");
 
-/* =====================================
-   INITIALIZE DROPDOWNS
-===================================== */
+// ======================================
+// LOCAL LEVEL
+// ======================================
 
-fillSelect(
-  "province",
-  RAJASWO_DATA.provinces,
-  "प्रदेश चयन गर्नुहोस्"
-);
-
-fillSelect(
-  "unit",
-  RAJASWO_DATA.units,
-  "मापन इकाई चयन गर्नुहोस्"
-);
-
-fillSelect(
-  "ownership",
-  RAJASWO_DATA.ownershipPeriods,
-  "स्वामित्व अवधि चयन गर्नुहोस्"
-);
-
-fillSelect(
-  "discountType",
-  RAJASWO_DATA.discountTypes,
-  "छुट प्रकार चयन गर्नुहोस्"
-);
-
-RAJASWO_DATA.transactions.forEach(item => {
-
-  const option = document.createElement("option");
-
-  option.value = item;
-
-  document.getElementById("transactions")
-    .appendChild(option);
-
+document.getElementById("province").addEventListener("change",function(){
+ const options=DATA.localLevels[this.value]||[];
+ populate("local",options,"स्थानीय तह चयन गर्नुहोस्");
 });
 
+// ======================================
+// HELPERS
+// ======================================
 
-/* =====================================
-   PROVINCE / LOCAL LEVEL
-===================================== */
+const get=id=>document.getElementById(id).value;
 
-document.getElementById("province")
-.addEventListener("change", function() {
+const checked=name=>{
+ const el=document.querySelector('input[name="'+name+'"]:checked');
+ return el?el.value:"";
+};
 
-  const province = this.value;
+const money=value=>"रु. "+Math.round(value).toLocaleString("en-IN");
 
-  const localLevels =
-    RAJASWO_DATA.localLevels[province] || [];
-
-  fillSelect(
-    "local",
-    localLevels,
-    "स्थानीय तह चयन गर्नुहोस्"
-  );
-
-  document.getElementById("local").disabled =
-    localLevels.length === 0;
-
-});
-
-
-/* =====================================
-   CURRENCY FORMAT
-===================================== */
-
-function formatCurrency(value) {
-
-  return "रु. " +
-    Number(value || 0).toLocaleString("en-IN");
-
+function number(id){
+ const v=Number(get(id));
+ return Number.isFinite(v)&&v>0?v:0;
 }
 
+// ======================================
+// CALCULATOR
+// ======================================
 
-/* =====================================
-   CALCULATION ENGINE PLACEHOLDER
-===================================== */
+function calculate(){
 
-function calculateRevenue() {
+ const amount=number("amount");
+ const buyers=Math.max(1,number("buyers"));
+ const owners=Math.max(1,number("owners"));
+ const eligible=Math.min(number("eligible"),buyers);
 
-  const rates = RAJASWO_DATA.rates;
+ const province=get("province");
+ const local=get("local");
+ const transaction=get("transaction");
 
-  const items = {
-    registration: rates.registration,
-    capital: rates.capital,
-    service: rates.service,
-    delay: rates.delay,
-    rokka: rates.rokka
-  };
+ if(!province||!local||!transaction||amount<=0){
+  ["registration","capital","service","delay","rokka","grandTotal"]
+   .forEach(id=>document.getElementById(id).textContent="रु. ०");
+  document.getElementById("status").textContent=
+   "प्रदेश, स्थानीय तह, कारोबार र थैली अङ्क प्रविष्ट गर्नुहोस्।";
+  return;
+ }
 
-  let total = 0;
+ const rates=DATA.rates;
 
-  Object.entries(items).forEach(([id, value]) => {
+ // Demonstration formula, not government-approved.
+ let registration=amount*rates.registration;
 
-    const amount = Number(value) || 0;
+ if(checked("discount")==="yes"&&eligible>0){
+  const discountShare=eligible/buyers;
+  registration=registration*(1-rates.discount*discountShare);
+ }
 
-    document.getElementById(id).textContent =
-      formatCurrency(amount);
+ let capitalRate=checked("relation")==="inside"
+  ?rates.capitalInside:rates.capitalOutside;
 
-    total += amount;
+ // Illustrative transaction exclusions
+ if(["अंशबण्डा","नामसारी","दाखिल खारेज"].includes(transaction)){
+  capitalRate=0;
+ }
 
-  });
+ const capital=amount*capitalRate;
 
-  document.getElementById("grandTotal").textContent =
-    formatCurrency(total);
+ // Sample fixed service and रोक्का fees
+ const service=rates.service;
+ const delay=rates.delay;
+ const rokka=rates.rokka;
 
+ const total=registration+capital+service+delay+rokka;
+
+ document.getElementById("registration").textContent=money(registration);
+ document.getElementById("capital").textContent=money(capital);
+ document.getElementById("service").textContent=money(service);
+ document.getElementById("delay").textContent=money(delay);
+ document.getElementById("rokka").textContent=money(rokka);
+ document.getElementById("grandTotal").textContent=money(total);
+
+ document.getElementById("status").textContent=
+  "नमुना दरअनुसार गणना गरिएको विवरण। आधिकारिक रकम होइन।";
 }
 
+// ======================================
+// EVENTS
+// ======================================
 
-/* =====================================
-   INPUT LISTENERS
-===================================== */
-
-document.querySelectorAll(
-  ".form-card input, .form-card select"
-).forEach(element => {
-
-  element.addEventListener("input", calculateRevenue);
-  element.addEventListener("change", calculateRevenue);
-
+document.querySelectorAll("input,select").forEach(el=>{
+ el.addEventListener("input",calculate);
+ el.addEventListener("change",calculate);
 });
 
+// ======================================
+// RESET
+// ======================================
 
-/* =====================================
-   RESET
-===================================== */
+document.getElementById("reset").addEventListener("click",()=>{
 
-document.getElementById("reset")
-.addEventListener("click", function() {
+ document.querySelectorAll(".form-card input").forEach(el=>{
+  if(el.type==="radio"){
+   el.checked=
+    (el.name==="relation"&&el.value==="inside")||
+    (el.name==="areaType"&&el.value==="different")||
+    (el.name==="discount"&&el.value==="no");
+  }else{
+   el.value="";
+  }
+ });
 
-  document.querySelectorAll(
-    ".form-card input"
-  ).forEach(input => {
+ ["owners","buyers"].forEach(id=>document.getElementById(id).value=1);
+ document.getElementById("eligible").value=0;
 
-    if (input.type === "radio") {
+ document.querySelectorAll(".form-card select").forEach(el=>{
+  el.selectedIndex=0;
+ });
 
-      input.checked =
-        input.value === "inside" ||
-        input.value === "different" ||
-        input.value === "no";
+ populate("local",[],"पहिले प्रदेश चयन गर्नुहोस्");
 
-    } else {
-
-      input.value = "";
-
-    }
-
-  });
-
-  document.querySelectorAll(
-    ".form-card select"
-  ).forEach(select => {
-
-    select.selectedIndex = 0;
-
-  });
-
-  document.getElementById("owners").value = 1;
-  document.getElementById("buyers").value = 1;
-  document.getElementById("eligible").value = 0;
-
-  document.getElementById("local").disabled = true;
-
-  calculateRevenue();
-
+ calculate();
 });
 
+// ======================================
+// PRINT
+// ======================================
 
-/* =====================================
-   PRINT
-===================================== */
-
-document.getElementById("print")
-.addEventListener("click", function() {
-
-  window.print();
-
+document.getElementById("print").addEventListener("click",()=>{
+ window.print();
 });
 
-
-/* INITIAL CALCULATION */
-
-calculateRevenue();
-
+calculate();
 </script>
 
 </body>
