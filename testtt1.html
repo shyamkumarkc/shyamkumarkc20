@@ -1,2204 +1,848 @@
 
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="ne">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Shyam Kumar K.C. | Banking, Finance, Share Market & Nepal</title>
+<title>राजस्व क्याल्कुलेटर | SHYAM KUMAR K.C.</title>
 
-<meta name="description"
-content="Explore banking, finance, share market, IPOs, Nepal information, useful tools and informative articles by Shyam Kumar K.C.">
+<meta name="description" content="नेपाल जग्गा रजिष्ट्रेशन राजस्व क्याल्कुलेटर। जग्गा कारोबारको राजस्व विवरण अनुमान गर्नुहोस्।">
 
-<meta name="keywords"
-content="Nepal banking, Nepal finance, share market Nepal, NEPSE, IPO Nepal, commercial banks, Nepal Rastra Bank, banking articles, Nepal information">
-
-<link rel="canonical" href="https://shyamkumarkc20.com.np/">
-
-<meta name="robots" content="index, follow">
-
-<meta property="og:type" content="website">
-<meta property="og:title" content="Shyam Kumar K.C. | Banking, Finance & Nepal">
-<meta property="og:description"
-content="Banking, finance, share market, IPOs, Nepal information and useful financial tools.">
-<meta property="og:url" content="https://shyamkumarkc20.com.np/">
-<meta property="og:image" content="https://shyamkumarkc20.com.np/brp.jpg">
-
-<link rel="shortcut icon" type="image/jpg" href="/brp.jpg">
+<link rel="canonical" href="https://shyamkumarkc20.com.np/tools/rajaswocalculator.html">
 
 <style>
-
-/* ================================
-   GLOBAL
-================================ */
-
-*{
-    box-sizing:border-box;
-    margin:0;
-    padding:0;
-}
-
-html{
-    scroll-behavior:smooth;
-}
-
-body{
-    font-family:
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        Roboto,
-        Arial,
-        sans-serif;
-    background:#f6f8fb;
-    color:#172033;
-    line-height:1.6;
-}
-
-a{
-    color:inherit;
-    text-decoration:none;
-}
-
-img{
-    max-width:100%;
-    display:block;
-}
-
-.container{
-    width:min(1180px,92%);
-    margin:auto;
-}
-
-
-/* ================================
-   HEADER
-================================ */
-
-.site-header{
-    background:#ffffff;
-    border-bottom:1px solid #e7ebf0;
-    position:sticky;
-    top:0;
-    z-index:1000;
-}
-
-.header-inner{
-    min-height:70px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:25px;
-}
-
-.logo{
-    font-size:21px;
-    font-weight:800;
-    letter-spacing:-.4px;
-    white-space:nowrap;
-}
-
-.logo span{
-    color:#1769d2;
-}
-
-.main-nav{
-    display:flex;
-    align-items:center;
-    gap:24px;
-}
-
-.main-nav a{
-    font-size:14px;
-    font-weight:600;
-    color:#4c5869;
-}
-
-.main-nav a:hover{
-    color:#1769d2;
-}
-
-.header-search{
-    width:190px;
-    position:relative;
-}
-
-.header-search input{
-    width:100%;
-    border:1px solid #dfe5ec;
-    border-radius:22px;
-    padding:9px 15px;
-    outline:none;
-    background:#f8fafc;
-}
-
-.header-search input:focus{
-    border-color:#1769d2;
-}
-
-
-/* ================================
-   HERO
-================================ */
-
-.hero{
-    background:#ffffff;
-    padding:70px 0 65px;
-    border-bottom:1px solid #e8ecf1;
-}
-
-.hero-grid{
-    display:grid;
-    grid-template-columns:1.5fr .8fr;
-    gap:55px;
-    align-items:center;
-}
-
-.hero-label{
-    display:inline-block;
-    font-size:12px;
-    font-weight:800;
-    text-transform:uppercase;
-    letter-spacing:1.5px;
-    color:#1769d2;
-    margin-bottom:14px;
+:root {
+  --primary:#14532d;
+  --secondary:#19804b;
+  --background:#f4f7f5;
+  --border:#e0e7e2;
+  --text:#26352b;
+  --muted:#718078;
 }
 
-.hero h1{
-    font-size:clamp(38px,5vw,64px);
-    line-height:1.08;
-    letter-spacing:-2px;
-    margin-bottom:20px;
-    max-width:750px;
+* {
+  box-sizing:border-box;
 }
 
-.hero h1 span{
-    color:#1769d2;
+body {
+  margin:0;
+  background:var(--background);
+  color:var(--text);
+  font-family:"Noto Sans Devanagari",Arial,sans-serif;
 }
 
-.hero-text{
-    max-width:650px;
-    color:#667085;
-    font-size:17px;
-    margin-bottom:28px;
+.container {
+  max-width:1150px;
+  margin:25px auto;
+  padding:15px;
 }
 
-.hero-search{
-    display:flex;
-    max-width:600px;
-    border:1px solid #dce2e9;
-    border-radius:10px;
-    background:#fff;
-    overflow:hidden;
-    box-shadow:0 8px 30px rgba(23,32,51,.06);
-}
-
-.hero-search input{
-    flex:1;
-    border:0;
-    outline:0;
-    padding:15px 17px;
-    font-size:14px;
-}
-
-.hero-search button{
-    border:0;
-    background:#1769d2;
-    color:white;
-    padding:0 25px;
-    font-weight:700;
-    cursor:pointer;
-}
-
-.hero-profile{
-    display:flex;
-    justify-content:center;
-}
-
-.hero-profile img{
-    width:220px;
-    height:220px;
-    object-fit:cover;
-    border-radius:50%;
-    border:8px solid #f0f5fb;
-}
-
-
-/* ================================
-   QUICK LINKS
-================================ */
-
-.quick-section{
-    background:#fff;
-    padding:25px 0;
-    border-bottom:1px solid #e8ecf1;
-}
-
-.quick-grid{
-    display:grid;
-    grid-template-columns:repeat(6,1fr);
-    gap:12px;
-}
-
-.quick-card{
-    padding:15px 12px;
-    border:1px solid #e4e9ef;
-    border-radius:9px;
-    text-align:center;
-    background:#fff;
-    font-size:13px;
-    font-weight:700;
-    transition:.2s;
-}
-
-.quick-card:hover{
-    transform:translateY(-2px);
-    border-color:#1769d2;
-    color:#1769d2;
-}
-
-
-/* ================================
-   SECTION
-================================ */
+/* Header */
 
-.section{
-    padding:55px 0;
+.hero {
+  background:linear-gradient(120deg,#104529,#23804a);
+  color:white;
+  padding:27px;
+  border-radius:13px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:22px;
 }
 
-.section-header{
-    display:flex;
-    justify-content:space-between;
-    align-items:end;
-    margin-bottom:25px;
-    gap:20px;
+.hero small {
+  letter-spacing:1.5px;
+  opacity:.8;
 }
 
-.section-title{
-    font-size:27px;
-    letter-spacing:-.6px;
+.hero h1 {
+  margin:10px 0;
+  font-size:27px;
 }
 
-.section-description{
-    color:#7b8492;
-    font-size:14px;
-    margin-top:3px;
+.hero p {
+  margin:0;
+  font-size:14px;
+  opacity:.9;
 }
 
-.view-all{
-    font-size:13px;
-    font-weight:700;
-    color:#1769d2;
-    white-space:nowrap;
+.hero-icon {
+  font-size:45px;
+  opacity:.7;
 }
 
+/* Layout */
 
-/* ================================
-   FEATURED
-================================ */
-
-.featured-grid{
-    display:grid;
-    grid-template-columns:1.5fr .8fr;
-    gap:24px;
-}
-
-.featured-main{
-    background:#fff;
-    border:1px solid #e4e9ef;
-    border-radius:14px;
-    overflow:hidden;
-    transition:.25s;
-}
-
-.featured-main:hover{
-    transform:translateY(-3px);
-    box-shadow:0 12px 35px rgba(23,32,51,.08);
+.layout {
+  display:grid;
+  grid-template-columns:minmax(0,1.6fr) minmax(280px,.8fr);
+  gap:20px;
+  align-items:start;
 }
 
-.featured-image{
-    height:280px;
-    background:#e9eef5;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:#7c8796;
+.form-card,.result-card {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:22px;
 }
 
-.featured-image img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-}
-
-.featured-content{
-    padding:25px;
-}
+/* Section */
 
-.article-category{
-    color:#1769d2;
-    font-size:11px;
-    font-weight:800;
-    text-transform:uppercase;
-    letter-spacing:1px;
+.section-title {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  border-bottom:1px solid var(--border);
+  padding-bottom:13px;
+  margin:5px 0 22px;
 }
 
-.featured-content h3{
-    font-size:28px;
-    line-height:1.2;
-    margin:8px 0 10px;
+.section-title:not(:first-child) {
+  margin-top:30px;
 }
 
-.article-description{
-    color:#6c7584;
-    font-size:14px;
+.section-number {
+  background:#eaf4ed;
+  color:var(--primary);
+  border-radius:6px;
+  padding:7px 10px;
+  font-size:12px;
+  font-weight:bold;
 }
 
-.read-more{
-    display:inline-block;
-    margin-top:18px;
-    color:#1769d2;
-    font-weight:700;
-    font-size:13px;
+.section-title h2 {
+  margin:0;
+  font-size:16px;
 }
-
-
-/* ================================
-   LATEST
-================================ */
 
-.latest-list{
-    background:#fff;
-    border:1px solid #e4e9ef;
-    border-radius:14px;
-    overflow:hidden;
-}
+/* Form */
 
-.latest-item{
-    display:block;
-    padding:18px 20px;
-    border-bottom:1px solid #edf0f4;
-    transition:.2s;
+.grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:19px 15px;
 }
 
-.latest-item:last-child{
-    border-bottom:0;
+.field {
+  min-width:0;
 }
 
-.latest-item:hover{
-    background:#f8fafc;
+.full {
+  grid-column:1/-1;
 }
 
-.latest-number{
-    color:#a0a8b4;
-    font-size:12px;
-    font-weight:800;
+.field label {
+  display:block;
+  font-size:13px;
+  font-weight:600;
+  margin-bottom:9px;
 }
 
-.latest-item h4{
-    font-size:15px;
-    line-height:1.35;
-    margin-top:3px;
+.field input:not([type=radio]),
+.field select {
+  width:100%;
+  height:44px;
+  padding:10px 12px;
+  border:1px solid #d8e1da;
+  border-radius:7px;
+  background:white;
+  font-family:inherit;
+  font-size:13px;
+  outline:none;
 }
 
-.latest-date{
-    display:block;
-    color:#8a93a1;
-    font-size:11px;
-    margin-top:5px;
+.field input:focus,
+.field select:focus {
+  border-color:var(--secondary);
+  box-shadow:0 0 0 3px #19804b15;
 }
-
 
-/* ================================
-   CATEGORY CARDS
-================================ */
-
-.category-grid{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:18px;
+.field select:disabled {
+  background:#f2f4f2;
 }
 
-.category-card{
-    background:#fff;
-    border:1px solid #e3e8ee;
-    border-radius:12px;
-    padding:25px;
-    min-height:180px;
-    transition:.25s;
+.radio-group {
+  display:flex;
+  gap:22px;
+  flex-wrap:wrap;
+  align-items:center;
+  min-height:40px;
 }
 
-.category-card:hover{
-    transform:translateY(-4px);
-    box-shadow:0 12px 30px rgba(23,32,51,.07);
+.radio-group label {
+  display:flex;
+  gap:7px;
+  align-items:center;
+  font-weight:normal;
+  margin:0;
+  cursor:pointer;
 }
 
-.category-icon{
-    font-size:28px;
-    margin-bottom:14px;
+.radio-group input {
+  accent-color:var(--primary);
 }
 
-.category-card h3{
-    font-size:18px;
-    margin-bottom:6px;
-}
+/* Results */
 
-.category-card p{
-    font-size:13px;
-    color:#707a89;
+.result-card {
+  position:sticky;
+  top:15px;
 }
-
 
-/* ================================
-   DATA SECTION
-================================ */
-
-.data-section{
-    background:#ffffff;
-    border-top:1px solid #e8ecf1;
-    border-bottom:1px solid #e8ecf1;
+.result-heading {
+  border-bottom:1px solid var(--border);
+  padding-bottom:17px;
 }
 
-.data-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:24px;
+.result-heading small {
+  color:var(--muted);
+  font-size:10px;
+  letter-spacing:1.3px;
 }
 
-.data-card{
-    background:#f8fafc;
-    border:1px solid #e3e8ee;
-    border-radius:13px;
-    overflow:hidden;
+.result-heading h2 {
+  color:var(--primary);
+  font-size:20px;
+  margin:8px 0 0;
 }
 
-.data-card-header{
-    padding:20px;
-    background:#fff;
-    border-bottom:1px solid #e3e8ee;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
+.result-item {
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  padding:15px 0;
+  border-bottom:1px solid #edf0ed;
+  font-size:13px;
 }
 
-.data-card-header h3{
-    font-size:18px;
+.result-item strong {
+  white-space:nowrap;
+  font-variant-numeric:tabular-nums;
 }
 
-.data-list{
-    display:grid;
-    grid-template-columns:1fr 1fr;
+.total {
+  background:var(--primary);
+  color:white;
+  padding:19px;
+  border-radius:9px;
+  margin-top:15px;
 }
 
-.data-item{
-    padding:15px 18px;
-    border-bottom:1px solid #e6eaf0;
-    border-right:1px solid #e6eaf0;
-    background:#f8fafc;
+.total span {
+  font-size:13px;
 }
 
-.data-item strong{
-    display:block;
-    font-size:14px;
+.total strong {
+  display:block;
+  font-size:25px;
+  margin-top:9px;
 }
 
-.data-item span{
-    font-size:11px;
-    color:#7c8795;
+.notice {
+  background:#fff8e8;
+  border:1px solid #f0dfb6;
+  color:#795c22;
+  padding:12px;
+  border-radius:7px;
+  font-size:11px;
+  line-height:1.8;
+  margin-top:15px;
 }
-
-
-/* ================================
-   IPO
-================================ */
 
-.ipo-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:18px;
-}
+/* Buttons */
 
-.ipo-card{
-    background:#fff;
-    border:1px solid #e2e7ed;
-    border-radius:12px;
-    padding:20px;
+.actions {
+  display:flex;
+  gap:10px;
+  justify-content:flex-end;
+  margin-top:30px;
 }
 
-.ipo-status{
-    display:inline-block;
-    font-size:10px;
-    font-weight:800;
-    text-transform:uppercase;
-    padding:4px 8px;
-    border-radius:20px;
-    background:#e8f5ec;
-    color:#188342;
-    margin-bottom:10px;
+button {
+  padding:12px 20px;
+  border:0;
+  border-radius:7px;
+  font-family:inherit;
+  font-weight:600;
+  cursor:pointer;
 }
 
-.ipo-status.upcoming{
-    background:#edf4ff;
-    color:#1769d2;
+.reset {
+  background:#edf1ee;
+  color:#33443a;
 }
 
-.ipo-card h3{
-    font-size:16px;
-    line-height:1.35;
-    margin-bottom:8px;
+.print {
+  background:var(--primary);
+  color:white;
 }
 
-.ipo-card p{
-    font-size:12px;
-    color:#7b8491;
+button:hover {
+  opacity:.9;
 }
 
+/* Responsive */
 
-/* ================================
-   EXPLORE
-================================ */
+@media(max-width:800px) {
+  .layout {
+    grid-template-columns:1fr;
+  }
 
-.explore-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:18px;
+  .result-card {
+    position:static;
+  }
 }
 
-.explore-card{
-    position:relative;
-    background:#172033;
-    color:#fff;
-    min-height:170px;
-    border-radius:13px;
-    padding:25px;
-    overflow:hidden;
-}
+@media(max-width:500px) {
+  .container {
+    padding:10px;
+    margin:10px auto;
+  }
 
-.explore-card small{
-    opacity:.65;
-}
+  .hero {
+    padding:20px 16px;
+  }
 
-.explore-card h3{
+  .hero h1 {
     font-size:22px;
-    margin:25px 0 5px;
+  }
+
+  .hero-icon {
+    font-size:30px;
+  }
+
+  .form-card,.result-card {
+    padding:16px;
+  }
+
+  .grid {
+    grid-template-columns:1fr;
+  }
+
+  .full {
+    grid-column:auto;
+  }
+
+  .actions button {
+    flex:1;
+    padding:11px 8px;
+  }
 }
 
-.explore-card p{
-    font-size:12px;
-    opacity:.7;
-}
+@media print {
+  body {
+    background:white;
+  }
 
+  #header,#footer,.actions {
+    display:none!important;
+  }
 
-/* ================================
-   TOOLS
-================================ */
+  .container {
+    margin:0;
+    max-width:100%;
+  }
 
-.tools-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:15px;
-}
-
-.tool-card{
-    background:#fff;
-    border:1px solid #e3e8ee;
-    padding:20px;
-    border-radius:11px;
-    font-weight:700;
-    font-size:14px;
-    transition:.2s;
-}
-
-.tool-card:hover{
-    border-color:#1769d2;
-    color:#1769d2;
-}
-
-
-/* ================================
-   ARTICLE GRID
-================================ */
-
-.article-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:20px;
-}
-
-.article-card{
-    background:#fff;
-    border:1px solid #e3e8ee;
-    border-radius:12px;
-    padding:21px;
-    transition:.25s;
-}
-
-.article-card:hover{
-    transform:translateY(-3px);
-    box-shadow:0 10px 28px rgba(23,32,51,.07);
-}
-
-.article-card h3{
-    font-size:18px;
-    line-height:1.3;
-    margin:8px 0;
-}
-
-.article-card p{
-    font-size:13px;
-    color:#737d8c;
-}
-
-.article-date{
-    font-size:11px;
-    color:#8c95a2;
-}
-
-
-/* ================================
-   CTA
-================================ */
-
-.cta{
-    background:#1769d2;
-    color:#fff;
-    border-radius:16px;
-    padding:40px;
-    margin:20px 0 60px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:25px;
-}
-
-.cta h2{
-    font-size:28px;
-    margin-bottom:5px;
-}
-
-.cta p{
-    opacity:.85;
-    font-size:14px;
-}
-
-.cta a{
-    background:#fff;
-    color:#1769d2;
-    padding:12px 20px;
-    border-radius:7px;
-    font-weight:800;
-    font-size:13px;
-    white-space:nowrap;
-}
-
-
-/* ================================
-   FOOTER
-================================ */
-
-footer{
-    background:#111827;
-    color:#fff;
-    padding:45px 0 25px;
-}
-
-.footer-grid{
-    display:grid;
-    grid-template-columns:2fr 1fr 1fr 1fr;
-    gap:35px;
-}
-
-footer h3{
-    font-size:17px;
-    margin-bottom:12px;
-}
-
-footer p,
-footer a{
-    color:#9ba5b5;
-    font-size:13px;
-}
-
-footer a{
+  .layout {
     display:block;
-    margin-bottom:6px;
+  }
+
+  .result-card {
+    margin-top:20px;
+    position:static;
+  }
 }
-
-footer a:hover{
-    color:#fff;
-}
-
-.footer-bottom{
-    border-top:1px solid #293142;
-    margin-top:30px;
-    padding-top:20px;
-    color:#7e899a;
-    font-size:12px;
-    text-align:center;
-}
-
-
-/* ================================
-   EMPTY / LOADING
-================================ */
-
-.loading{
-    color:#8a94a2;
-    font-size:13px;
-    padding:20px 0;
-}
-
-.error{
-    color:#c0392b;
-    font-size:13px;
-}
-
-
-/* ================================
-   MOBILE
-================================ */
-
-@media(max-width:900px){
-
-    .main-nav{
-        display:none;
-    }
-
-    .header-search{
-        width:160px;
-    }
-
-    .hero-grid{
-        grid-template-columns:1fr;
-    }
-
-    .hero-profile{
-        order:-1;
-    }
-
-    .hero{
-        padding:45px 0;
-    }
-
-    .hero-profile img{
-        width:150px;
-        height:150px;
-    }
-
-    .quick-grid{
-        grid-template-columns:repeat(3,1fr);
-    }
-
-    .featured-grid,
-    .data-grid{
-        grid-template-columns:1fr;
-    }
-
-    .category-grid{
-        grid-template-columns:repeat(2,1fr);
-    }
-
-    .ipo-grid,
-    .article-grid{
-        grid-template-columns:1fr 1fr;
-    }
-
-    .footer-grid{
-        grid-template-columns:1fr 1fr;
-    }
-}
-
-
-@media(max-width:600px){
-
-    .container{
-        width:94%;
-    }
-
-    .header-inner{
-        min-height:60px;
-    }
-
-    .logo{
-        font-size:17px;
-    }
-
-    .header-search{
-        display:none;
-    }
-
-    .hero h1{
-        font-size:38px;
-        letter-spacing:-1.2px;
-    }
-
-    .hero-text{
-        font-size:15px;
-    }
-
-    .hero-search{
-        display:block;
-        border:0;
-        box-shadow:none;
-    }
-
-    .hero-search input{
-        width:100%;
-        border:1px solid #dce2e9;
-        border-radius:8px;
-        margin-bottom:8px;
-    }
-
-    .hero-search button{
-        width:100%;
-        height:45px;
-        border-radius:8px;
-    }
-
-    .quick-grid{
-        grid-template-columns:repeat(2,1fr);
-    }
-
-    .section{
-        padding:40px 0;
-    }
-
-    .section-header{
-        align-items:flex-start;
-    }
-
-    .section-title{
-        font-size:23px;
-    }
-
-    .featured-image{
-        height:200px;
-    }
-
-    .featured-content h3{
-        font-size:23px;
-    }
-
-    .category-grid,
-    .ipo-grid,
-    .article-grid,
-    .explore-grid,
-    .tools-grid{
-        grid-template-columns:1fr;
-    }
-
-    .data-list{
-        grid-template-columns:1fr;
-    }
-
-    .cta{
-        display:block;
-        padding:30px 22px;
-    }
-
-    .cta a{
-        display:inline-block;
-        margin-top:20px;
-    }
-
-    .footer-grid{
-        grid-template-columns:1fr;
-    }
-}
-
 </style>
-
-<!-- WebSite Schema -->
-<script type="application/ld+json">
-{
-    "@context":"https://schema.org",
-    "@type":"WebSite",
-    "name":"Shyam Kumar K.C.",
-    "url":"https://shyamkumarkc20.com.np/",
-    "description":"Banking, finance, share market and Nepal information portal.",
-    "potentialAction":{
-        "@type":"SearchAction",
-        "target":"https://shyamkumarkc20.com.np/search?q={search_term_string}",
-        "query-input":"required name=search_term_string"
-    }
-}
-</script>
-
 </head>
 
 <body>
 
-<!-- ================================
-     HEADER
-================================ -->
-
-<header class="site-header">
-
-<div class="container header-inner">
-
-<a href="/" class="logo">
-    SHYAM <span>KUMAR K.C.</span>
-</a>
-
-<nav class="main-nav">
-    <a href="/banking/">Banking</a>
-    <a href="/sharemarket/">Share Market</a>
-    <a href="/article/">Articles</a>
-    <a href="/nepal/">Nepal</a>
-    <a href="/tools/">Tools</a>
-</nav>
-
-<form class="header-search" action="/search" method="get">
-    <input
-        type="search"
-        name="q"
-        placeholder="Search..."
-        aria-label="Search website">
-</form>
-
-</div>
-
-</header>
-
-
-<!-- ================================
-     HERO
-================================ -->
-
-<section class="hero">
-
-<div class="container hero-grid">
-
-<div>
-
-<span class="hero-label">
-    Banking • Finance • Nepal
-</span>
-
-<h1>
-    Knowledge for <span>Nepal</span>
-</h1>
-
-<p class="hero-text">
-    Explore banking information, financial articles,
-    share market resources, IPOs, Nepal information
-    and useful online tools.
-</p>
-
-<form class="hero-search" action="/search" method="get">
-
-<input
-    type="search"
-    name="q"
-    placeholder="Search banks, IPOs, articles, tools..."
-    aria-label="Search website">
-
-<button type="submit">
-    Search
-</button>
-
-</form>
-
-</div>
-
-<div class="hero-profile">
-
-<img
-    src="/brp.jpg"
-    alt="Shyam Kumar K.C."
-    width="220"
-    height="220">
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- ================================
-     QUICK ACCESS
-================================ -->
-
-<section class="quick-section">
-
-<div class="container">
-
-<div class="quick-grid">
-
-<a class="quick-card" href="/banking/commercialbanks">
-    🏦 Commercial Banks
-</a>
-
-<a class="quick-card" href="/banking/nepalrastrabank">
-    🏛️ Nepal Rastra Bank
-</a>
-
-<a class="quick-card" href="/sharemarket/ipo">
-    📊 IPO
-</a>
-
-<a class="quick-card" href="/sharemarket/">
-    📈 NEPSE
-</a>
-
-<a class="quick-card" href="/sharemarket/CDSC">
-    📑 CDSC
-</a>
-
-<a class="quick-card" href="/tools/emicalculator">
-    🧮 EMI Calculator
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- ================================
-     FEATURED
-================================ -->
-
-<section class="section">
-
-<div class="container">
-
-<div class="section-header">
-
-<div>
-<h2 class="section-title">Featured</h2>
-<p class="section-description">
-    Important guides and articles
-</p>
-</div>
-
-<a href="/article/" class="view-all">
-    View all →
-</a>
-
-</div>
-
-
-<div class="featured-grid">
-
-<div id="featuredArticle">
-    <div class="loading">Loading featured article...</div>
-</div>
-
-
-<div>
-
-<div class="section-header">
-<h2 class="section-title" style="font-size:21px;">
-    Latest
-</h2>
-</div>
-
-<div id="latestArticles" class="latest-list">
-    <div class="loading">Loading articles...</div>
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- ================================
-     CATEGORIES
-================================ -->
-
-<section class="section" style="padding-top:10px;">
-
-<div class="container">
-
-<div class="section-header">
-
-<div>
-<h2 class="section-title">
-    Explore by Category
-</h2>
-
-<p class="section-description">
-    Find information by topic
-</p>
-</div>
-
-</div>
-
-
-<div class="category-grid">
-
-<a href="/banking/" class="category-card">
-
-<div class="category-icon">🏦</div>
-
-<h3>Banking</h3>
-
-<p>
-Commercial banks, development banks,
-NRB, CIB, banking services and concepts.
-</p>
-
-</a>
-
-
-<a href="/sharemarket/" class="category-card">
-
-<div class="category-icon">📈</div>
-
-<h3>Share Market</h3>
-
-<p>
-IPO, NEPSE, CDSC, brokers,
-MeroShare and capital market information.
-</p>
-
-</a>
-
-
-<a href="/nepal/" class="category-card">
-
-<div class="category-icon">🇳🇵</div>
-
-<h3>Nepal</h3>
-
-<p>
-Places, geography, highways,
-cable cars and useful information about Nepal.
-</p>
-
-</a>
-
-
-<a href="/tools/" class="category-card">
-
-<div class="category-icon">🛠️</div>
-
-<h3>Tools</h3>
-
-<p>
-Useful calculators, converters and
-other online tools.
-</p>
-
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- ================================
-     BANKING DATA
-================================ -->
-
-<section class="section data-section">
-
-<div class="container">
-
-<div class="section-header">
-
-<div>
-<h2 class="section-title">
-    Banking Directory
-</h2>
-
-<p class="section-description">
-    Explore banking institutions
-</p>
-</div>
-
-<a href="/banking/commercialbanks" class="view-all">
-    Explore →
-</a>
-
-</div>
-
-
-<div class="data-grid">
-
-<div class="data-card">
-
-<div class="data-card-header">
-
-<h3>Commercial Banks</h3>
-
-<a href="/banking/commercialbanks"
-class="view-all">
-View all
-</a>
-
-</div>
-
-<div id="commercialBanks" class="data-list">
-
-<div class="loading">
-Loading banks...
-</div>
-
-</div>
-
-</div>
-
-
-<div class="data-card">
-
-<div class="data-card-header">
-
-<h3>Development Banks</h3>
-
-<a href="/banking/developmentbanks"
-class="view-all">
-View all
-</a>
-
-</div>
-
-<div id="developmentBanks" class="data-list">
-
-<div class="loading">
-Loading banks...
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- ================================
-     IPO
-================================ -->
-
-<section class="section">
-
-<div class="container">
-
-<div class="section-header">
-
-<div>
-
-<h2 class="section-title">
-    IPO & Issue Information
-</h2>
-
-<p class="section-description">
-    Current and upcoming public issues
-</p>
-
-</div>
-
-<a href="/sharemarket/ipo" class="view-all">
-    View IPO →
-</a>
-
-</div>
-
-
-<div id="ipoContainer" class="ipo-grid">
-
-<div class="loading">
-Loading IPO information...
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- ================================
-     EXPLORE NEPAL
-================================ -->
-
-<section class="section">
-
-<div class="container">
-
-<div class="section-header">
-
-<div>
-
-<h2 class="section-title">
-    Explore Nepal
-</h2>
-
-<p class="section-description">
-    Useful information about Nepal
-</p>
-
-</div>
-
-<a href="/nepal/" class="view-all">
-    Explore Nepal →
-</a>
-
-</div>
-
-
-<div class="explore-grid">
-
-<a href="/article/topplacestovisitinbhaktapur"
-class="explore-card">
-
-<small>TRAVEL</small>
-
-<h3>Bhaktapur</h3>
-
-<p>
-Places to visit and explore in Bhaktapur.
-</p>
-
-</a>
-
-
-<a href="/nepal/cablecars"
-class="explore-card">
-
-<small>TRANSPORT</small>
-
-<h3>Cable Cars</h3>
-
-<p>
-Cable car information across Nepal.
-</p>
-
-</a>
-
-
-<a href="/geography/HighwaysinNepal"
-class="explore-card">
-
-<small>GEOGRAPHY</small>
-
-<h3>Highways in Nepal</h3>
-
-<p>
-Explore Nepal's major highways.
-</p>
-
-</a>
-
-
-<a href="/nepal/nationalparks"
-class="explore-card">
-
-<small>NATURE</small>
-
-<h3>National Parks</h3>
-
-<p>
-Discover protected areas of Nepal.
-</p>
-
-</a>
-
-
-<a href="/nepal/petroleumprice"
-class="explore-card">
-
-<small>ECONOMY</small>
-
-<h3>Petroleum Price</h3>
-
-<p>
-Latest petroleum price information.
-</p>
-
-</a>
-
-
-<a href="/nepal/location"
-class="explore-card">
-
-<small>LOCATION</small>
-
-<h3>Nepal Locations</h3>
-
-<p>
-Explore locations and geographical information.
-</p>
-
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- ================================
-     TOOLS
-================================ -->
-
-<section class="section">
-
-<div class="container">
-
-<div class="section-header">
-
-<div>
-
-<h2 class="section-title">
-    Useful Tools
-</h2>
-
-<p class="section-description">
-    Simple tools for everyday use
-</p>
-
-</div>
-
-<a href="/tools/" class="view-all">
-    All tools →
-</a>
-
-</div>
-
-
-<div class="tools-grid">
-
-<a href="/tools/emicalculator" class="tool-card">
-    🧮 EMI Calculator
-</a>
-
-<a href="/tools/goldandsilver" class="tool-card">
-    🪙 Gold & Silver
-</a>
-
-<a href="/tools/preetitounicode" class="tool-card">
-    🔤 Preeti ↔ Unicode
-</a>
-
-<a href="/nepal/location" class="tool-card">
-    📍 Nepal Location
-</a>
-
-<a href="/banking/internet-banking" class="tool-card">
-    💻 Internet Banking
-</a>
-
-<a href="/banking/mobile-banking" class="tool-card">
-    📱 Mobile Banking
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- ================================
-     LATEST ARTICLES
-================================ -->
-
-<section class="section data-section">
-
-<div class="container">
-
-<div class="section-header">
-
-<div>
-
-<h2 class="section-title">
-    Latest Articles
-</h2>
-
-<p class="section-description">
-    Recently published information and guides
-</p>
-
-</div>
-
-<a href="/article/" class="view-all">
-    All articles →
-</a>
-
-</div>
-
-
-<div id="articleGrid" class="article-grid">
-
-<div class="loading">
-Loading latest articles...
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- ================================
-     CTA
-================================ -->
-
-<div class="container">
-
-<div class="cta">
-
-<div>
-
-<h2>Explore the Website</h2>
-
-<p>
-Banking, finance, share market, Nepal information
-and useful tools in one place.
-</p>
-
-</div>
-
-<a href="/article/">
-    Explore Articles →
-</a>
-
-</div>
-
-</div>
-
-
-<!-- ================================
-     FOOTER
-================================ -->
-
-<footer>
-
-<div class="container footer-grid">
-
-<div>
-
-<h3>SHYAM KUMAR K.C.</h3>
-
-<p>
-Banking, finance, share market and
-Nepal information resource.
-</p>
-
-</div>
-
-
-<div>
-
-<h3>Banking</h3>
-
-<a href="/banking/commercialbanks">
-Commercial Banks
-</a>
-
-<a href="/banking/developmentbanks">
-Development Banks
-</a>
-
-<a href="/banking/nepalrastrabank">
-Nepal Rastra Bank
-</a>
-
-<a href="/banking/internet-banking">
-Internet Banking
-</a>
-
-</div>
-
-
-<div>
-
-<h3>Share Market</h3>
-
-<a href="/sharemarket/">
-Share Market
-</a>
-
-<a href="/sharemarket/ipo">
-IPO
-</a>
-
-<a href="/sharemarket/CDSC">
-CDSC
-</a>
-
-<a href="/sharemarket/sharebrokers">
-Share Brokers
-</a>
-
-</div>
-
-
-<div>
-
-<h3>Website</h3>
-
-<a href="/article/">
-Articles
-</a>
-
-<a href="/nepal/">
-Nepal
-</a>
-
-<a href="/tools/">
-Tools
-</a>
-
-<a href="/sitemap.xml">
-Sitemap
-</a>
-
-</div>
-
-</div>
-
-
-<div class="container footer-bottom">
-
-© <span id="year"></span>
-Shyam Kumar K.C. All rights reserved.
-
-</div>
-
-</footer>
-
+<div id="header"></div>
+
+<main class="container">
+
+  <section class="hero">
+    <div>
+      <small>NEPAL LAND REVENUE CALCULATOR</small>
+      <h1>राजस्व क्याल्कुलेटर</h1>
+      <p>जग्गा रजिष्ट्रेशन तथा राजस्व गणना उपकरण</p>
+    </div>
+    <div class="hero-icon">रु.</div>
+  </section>
+
+  <div class="layout">
+
+    <!-- INPUT FORM -->
+
+    <section class="form-card">
+
+      <div class="section-title">
+        <span class="section-number">01</span>
+        <h2>स्थान तथा कारोबार विवरण</h2>
+      </div>
+
+      <div class="grid">
+
+        <div class="field">
+          <label>प्रदेश छान्नुहोस्</label>
+          <select id="province">
+            <option value="">प्रदेश चयन गर्नुहोस्</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>स्थानीय तह</label>
+          <select id="local" disabled>
+            <option value="">स्थानीय तह चयन गर्नुहोस्</option>
+          </select>
+        </div>
+
+        <div class="field full">
+          <label>कारोबार शीर्षक</label>
+          <input id="transaction" list="transactions"
+                 placeholder="कारोबार खोज्नुहोस्...">
+          <datalist id="transactions"></datalist>
+        </div>
+
+      </div>
+
+      <div class="section-title">
+        <span class="section-number">02</span>
+        <h2>कारोबारको थप विवरण</h2>
+      </div>
+
+      <div class="grid">
+
+        <div class="field full">
+          <label>नाता / पुस्ता</label>
+          <div class="radio-group">
+            <label>
+              <input type="radio" name="relation" value="inside" checked>
+              तीन पुस्ता भित्र
+            </label>
+            <label>
+              <input type="radio" name="relation" value="outside">
+              तीन पुस्ता बाहिर
+            </label>
+          </div>
+        </div>
+
+        <div class="field full">
+          <label>क्षेत्रफल प्रकार</label>
+          <div class="radio-group">
+            <label>
+              <input type="radio" name="areaType" value="different" checked>
+              क्षेत्रफल फरक
+            </label>
+            <label>
+              <input type="radio" name="areaType" value="equal">
+              क्षेत्रफल बराबर
+            </label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>क्षेत्रफल मापन इकाई</label>
+          <select id="unit"></select>
+        </div>
+
+        <div class="field">
+          <label>जम्मा जग्गाधनी संख्या</label>
+          <input type="number" id="owners" min="1" value="1">
+        </div>
+
+        <div class="field">
+          <label>थैली अङ्क (रु.)</label>
+          <input type="number" id="amount" min="0"
+                 placeholder="रकम प्रविष्ट गर्नुहोस्">
+        </div>
+
+        <div class="field">
+          <label>स्वामित्व अवधि</label>
+          <select id="ownership"></select>
+        </div>
+
+        <div class="field full">
+          <label>रजिष्ट्रेशन दस्तुरमा छुट</label>
+          <div class="radio-group">
+            <label>
+              <input type="radio" name="discount" value="yes">
+              हो
+            </label>
+            <label>
+              <input type="radio" name="discount" value="no" checked>
+              होइन
+            </label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>छुट प्रकार</label>
+          <select id="discountType"></select>
+        </div>
+
+        <div class="field">
+          <label>छुट पाउने संख्या</label>
+          <input type="number" id="eligible" min="0" value="0">
+        </div>
+
+        <div class="field">
+          <label>जम्मा खरिदकर्ता संख्या</label>
+          <input type="number" id="buyers" min="1" value="1">
+        </div>
+
+      </div>
+
+      <div class="actions">
+        <button class="reset" id="reset">रिसेट गर्नुहोस्</button>
+        <button class="print" id="print">प्रिन्ट गर्नुहोस्</button>
+      </div>
+
+    </section>
+
+    <!-- RESULT PANEL -->
+
+    <aside class="result-card">
+
+      <div class="result-heading">
+        <small>REVENUE CALCULATION</small>
+        <h2>राजस्व विवरण</h2>
+      </div>
+
+      <div class="result-item">
+        <span>रजिष्ट्रेशन दस्तुर</span>
+        <strong id="registration">रु. ०</strong>
+      </div>
+
+      <div class="result-item">
+        <span>लाभकर</span>
+        <strong id="capital">रु. ०</strong>
+      </div>
+
+      <div class="result-item">
+        <span>सेवा शुल्क</span>
+        <strong id="service">रु. ०</strong>
+      </div>
+
+      <div class="result-item">
+        <span>विलम्ब शुल्क</span>
+        <strong id="delay">रु. ०</strong>
+      </div>
+
+      <div class="result-item">
+        <span>रोक्का दस्तुर</span>
+        <strong id="rokka">रु. ०</strong>
+      </div>
+
+      <div class="total">
+        <span>कुल बुझाउनुपर्ने रकम</span>
+        <strong id="grandTotal">रु. ०</strong>
+      </div>
+
+      <div class="notice">
+        सूचना: यो प्रारम्भिक प्रतिकृति हो। आधिकारिक राजस्व दर तथा
+        गणना सूत्रहरू जडान नभएसम्म देखाइएको रकम वास्तविक सरकारी
+        दायित्व होइन।
+      </div>
+
+    </aside>
+
+  </div>
+
+</main>
+
+<div id="footer"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
 <script>
+/* Shared website header and footer */
+if (window.jQuery) {
+  $('#header').load('/assets/header.html');
+  $('#footer').load('/assets/footer.html');
+}
 
-/* =================================
-   CONFIGURATION
-================================= */
+/* =====================================
+   INTERNAL JSON DATA
+===================================== */
 
-const BASE = "";
+const RAJASWO_DATA = {
+  provinces: [
+    "कोशी प्रदेश",
+    "मधेश प्रदेश",
+    "बागमती प्रदेश",
+    "गण्डकी प्रदेश",
+    "लुम्बिनी प्रदेश",
+    "कर्णाली प्रदेश",
+    "सुदूरपश्चिम प्रदेश"
+  ],
+
+  localLevels: {
+    "बागमती प्रदेश": [
+      "काठमाडौं महानगरपालिका",
+      "ललितपुर महानगरपालिका",
+      "भरतपुर महानगरपालिका",
+      "हेटौंडा उपमहानगरपालिका",
+      "चौतारा साँगाचोकगढी नगरपालिका"
+    ]
+  },
+
+  transactions: [
+    "राजीनामा",
+    "बकसपत्र",
+    "हालैदेखिको बकसपत्र",
+    "अंशबण्डा",
+    "अंशभरपाई",
+    "नामसारी",
+    "दाखिल खारेज",
+    "सट्टापट्टा",
+    "धितो बन्धक"
+  ],
+
+  units: [
+    "रोपनी / आना / पैसा / दाम",
+    "बिघा / कठ्ठा / धुर",
+    "वर्ग मिटर"
+  ],
+
+  ownershipPeriods: [
+    "५ वर्षभन्दा कम",
+    "५ वर्ष वा बढी"
+  ],
+
+  discountTypes: [
+    "महिला",
+    "ज्येष्ठ नागरिक",
+    "एकल महिला",
+    "अपाङ्गता भएका व्यक्ति",
+    "अन्य"
+  ],
+
+  // Demonstration values only.
+  // Replace with verified calculation rules.
+  rates: {
+    registration: 0,
+    capital: 0,
+    service: 0,
+    delay: 0,
+    rokka: 0
+  }
+};
 
 
-/* =================================
-   HELPERS
-================================= */
+/* =====================================
+   DROPDOWN GENERATOR
+===================================== */
 
-async function loadJSON(url){
+function fillSelect(id, values, placeholder) {
 
-    const response = await fetch(url, {
-        cache:"no-cache"
-    });
+  const select = document.getElementById(id);
 
-    if(!response.ok){
-        throw new Error("Unable to load " + url);
-    }
+  select.innerHTML =
+    `<option value="">${placeholder}</option>`;
 
-    return await response.json();
+  values.forEach(value => {
+
+    const option = document.createElement("option");
+
+    option.value = value;
+    option.textContent = value;
+
+    select.appendChild(option);
+
+  });
 }
 
 
-function escapeHTML(value){
+/* =====================================
+   INITIALIZE DROPDOWNS
+===================================== */
 
-    if(value === null || value === undefined){
-        return "";
-    }
+fillSelect(
+  "province",
+  RAJASWO_DATA.provinces,
+  "प्रदेश चयन गर्नुहोस्"
+);
 
-    return String(value)
-        .replace(/&/g,"&amp;")
-        .replace(/</g,"&lt;")
-        .replace(/>/g,"&gt;")
-        .replace(/"/g,"&quot;")
-        .replace(/'/g,"&#039;");
+fillSelect(
+  "unit",
+  RAJASWO_DATA.units,
+  "मापन इकाई चयन गर्नुहोस्"
+);
+
+fillSelect(
+  "ownership",
+  RAJASWO_DATA.ownershipPeriods,
+  "स्वामित्व अवधि चयन गर्नुहोस्"
+);
+
+fillSelect(
+  "discountType",
+  RAJASWO_DATA.discountTypes,
+  "छुट प्रकार चयन गर्नुहोस्"
+);
+
+RAJASWO_DATA.transactions.forEach(item => {
+
+  const option = document.createElement("option");
+
+  option.value = item;
+
+  document.getElementById("transactions")
+    .appendChild(option);
+
+});
+
+
+/* =====================================
+   PROVINCE / LOCAL LEVEL
+===================================== */
+
+document.getElementById("province")
+.addEventListener("change", function() {
+
+  const province = this.value;
+
+  const localLevels =
+    RAJASWO_DATA.localLevels[province] || [];
+
+  fillSelect(
+    "local",
+    localLevels,
+    "स्थानीय तह चयन गर्नुहोस्"
+  );
+
+  document.getElementById("local").disabled =
+    localLevels.length === 0;
+
+});
+
+
+/* =====================================
+   CURRENCY FORMAT
+===================================== */
+
+function formatCurrency(value) {
+
+  return "रु. " +
+    Number(value || 0).toLocaleString("en-IN");
+
 }
 
 
-function formatDate(date){
+/* =====================================
+   CALCULATION ENGINE PLACEHOLDER
+===================================== */
 
-    if(!date){
-        return "";
-    }
+function calculateRevenue() {
 
-    const d = new Date(date);
+  const rates = RAJASWO_DATA.rates;
 
-    if(isNaN(d)){
-        return escapeHTML(date);
-    }
+  const items = {
+    registration: rates.registration,
+    capital: rates.capital,
+    service: rates.service,
+    delay: rates.delay,
+    rokka: rates.rokka
+  };
 
-    return d.toLocaleDateString("en-US",{
-        year:"numeric",
-        month:"short",
-        day:"numeric"
-    });
+  let total = 0;
+
+  Object.entries(items).forEach(([id, value]) => {
+
+    const amount = Number(value) || 0;
+
+    document.getElementById(id).textContent =
+      formatCurrency(amount);
+
+    total += amount;
+
+  });
+
+  document.getElementById("grandTotal").textContent =
+    formatCurrency(total);
+
 }
 
 
-/* =================================
-   ARTICLES
-================================= */
+/* =====================================
+   INPUT LISTENERS
+===================================== */
 
-async function loadArticles(){
+document.querySelectorAll(
+  ".form-card input, .form-card select"
+).forEach(element => {
 
-    const featured =
-        document.getElementById("featuredArticle");
+  element.addEventListener("input", calculateRevenue);
+  element.addEventListener("change", calculateRevenue);
 
-    const latest =
-        document.getElementById("latestArticles");
-
-    const articleGrid =
-        document.getElementById("articleGrid");
-
-    try{
-
-        const data =
-            await loadJSON("/js/articles.json");
-
-        let articles =
-            Array.isArray(data)
-            ? data
-            : data.articles || [];
-
-        articles.sort((a,b)=>
-            new Date(b.updated || b.date || 0) -
-            new Date(a.updated || a.date || 0)
-        );
+});
 
 
-        /* FEATURED */
+/* =====================================
+   RESET
+===================================== */
 
-        const featuredArticle =
-            articles.find(a=>a.featured) ||
-            articles[0];
+document.getElementById("reset")
+.addEventListener("click", function() {
 
+  document.querySelectorAll(
+    ".form-card input"
+  ).forEach(input => {
 
-        if(featuredArticle){
+    if (input.type === "radio") {
 
-            const image =
-                featuredArticle.image
-                ? `
-                    <img
-                    src="${escapeHTML(featuredArticle.image)}"
-                    alt="${escapeHTML(featuredArticle.title)}"
-                    loading="lazy">
-                  `
-                :
-                `<span>Featured Article</span>`;
+      input.checked =
+        input.value === "inside" ||
+        input.value === "different" ||
+        input.value === "no";
 
+    } else {
 
-            featured.innerHTML = `
-
-                <article class="featured-main">
-
-                    <a href="${escapeHTML(featuredArticle.url)}">
-
-                        <div class="featured-image">
-
-                            ${image}
-
-                        </div>
-
-                        <div class="featured-content">
-
-                            <span class="article-category">
-                                ${escapeHTML(featuredArticle.category || "Article")}
-                            </span>
-
-                            <h3>
-                                ${escapeHTML(featuredArticle.title)}
-                            </h3>
-
-                            <p class="article-description">
-                                ${escapeHTML(featuredArticle.description || "")}
-                            </p>
-
-                            <span class="read-more">
-                                Read article →
-                            </span>
-
-                        </div>
-
-                    </a>
-
-                </article>
-
-            `;
-        }
-
-
-        /* LATEST SIDE LIST */
-
-        const latestArticles =
-            articles.slice(0,6);
-
-        latest.innerHTML =
-            latestArticles.map((article,index)=>`
-
-                <a
-                    href="${escapeHTML(article.url)}"
-                    class="latest-item">
-
-                    <span class="latest-number">
-                        0${index+1}
-                    </span>
-
-                    <h4>
-                        ${escapeHTML(article.title)}
-                    </h4>
-
-                    <span class="latest-date">
-                        ${formatDate(
-                            article.updated ||
-                            article.date
-                        )}
-                    </span>
-
-                </a>
-
-            `).join("");
-
-
-        /* ARTICLE GRID */
-
-        articleGrid.innerHTML =
-            articles.slice(0,9).map(article=>`
-
-                <article class="article-card">
-
-                    <span class="article-category">
-                        ${escapeHTML(article.category || "Article")}
-                    </span>
-
-                    <h3>
-                        <a href="${escapeHTML(article.url)}">
-                            ${escapeHTML(article.title)}
-                        </a>
-                    </h3>
-
-                    <p>
-                        ${escapeHTML(
-                            article.description || ""
-                        )}
-                    </p>
-
-                    <span class="article-date">
-                        ${formatDate(
-                            article.updated ||
-                            article.date
-                        )}
-                    </span>
-
-                </article>
-
-            `).join("");
+      input.value = "";
 
     }
 
-    catch(error){
+  });
 
-        featured.innerHTML =
-            `<p class="error">
-                Featured article unavailable.
-             </p>`;
+  document.querySelectorAll(
+    ".form-card select"
+  ).forEach(select => {
 
-        latest.innerHTML =
-            `<p class="error">
-                Articles unavailable.
-             </p>`;
+    select.selectedIndex = 0;
 
-        articleGrid.innerHTML =
-            `<p class="error">
-                Unable to load articles.
-             </p>`;
+  });
 
-        console.error(error);
-    }
-}
+  document.getElementById("owners").value = 1;
+  document.getElementById("buyers").value = 1;
+  document.getElementById("eligible").value = 0;
 
+  document.getElementById("local").disabled = true;
 
-/* =================================
-   COMMERCIAL BANKS
-================================= */
+  calculateRevenue();
 
-async function loadCommercialBanks(){
+});
 
-    const container =
-        document.getElementById("commercialBanks");
 
-    try{
+/* =====================================
+   PRINT
+===================================== */
 
-        const data =
-            await loadJSON(
-                "/js/commercialbanks.json"
-            );
+document.getElementById("print")
+.addEventListener("click", function() {
 
-        const banks =
-            Array.isArray(data)
-            ? data
-            : data.banks || [];
+  window.print();
 
-        container.innerHTML =
-            banks.slice(0,8).map(bank=>`
+});
 
-                <a
-                    class="data-item"
-                    href="/banking/commercialbanks?bank=${encodeURIComponent(
-                        bank.Code || ""
-                    )}">
 
-                    <strong>
-                        ${escapeHTML(
-                            bank.Name ||
-                            "Commercial Bank"
-                        )}
-                    </strong>
+/* INITIAL CALCULATION */
 
-                    <span>
-                        ${escapeHTML(
-                            bank.Code || ""
-                        )}
-                    </span>
-
-                </a>
-
-            `).join("");
-
-    }
-
-    catch(error){
-
-        container.innerHTML =
-            `<p class="error" style="padding:20px;">
-                Unable to load banks.
-             </p>`;
-
-        console.error(error);
-    }
-}
-
-
-/* =================================
-   DEVELOPMENT BANKS
-================================= */
-
-async function loadDevelopmentBanks(){
-
-    const container =
-        document.getElementById(
-            "developmentBanks"
-        );
-
-    try{
-
-        const data =
-            await loadJSON(
-                "/js/developmentbanks.json"
-            );
-
-        const banks =
-            Array.isArray(data)
-            ? data
-            : data.banks || [];
-
-        container.innerHTML =
-            banks.slice(0,8).map(bank=>`
-
-                <a
-                    class="data-item"
-                    href="/banking/developmentbanks">
-
-                    <strong>
-                        ${escapeHTML(
-                            bank.Name ||
-                            bank.name ||
-                            "Development Bank"
-                        )}
-                    </strong>
-
-                    <span>
-                        ${escapeHTML(
-                            bank.Code ||
-                            bank.code ||
-                            ""
-                        )}
-                    </span>
-
-                </a>
-
-            `).join("");
-
-    }
-
-    catch(error){
-
-        container.innerHTML =
-            `<p class="error" style="padding:20px;">
-                Unable to load banks.
-             </p>`;
-
-        console.error(error);
-    }
-}
-
-
-/* =================================
-   IPO
-================================= */
-
-async function loadIPO(){
-
-    const container =
-        document.getElementById(
-            "ipoContainer"
-        );
-
-    try{
-
-        const data =
-            await loadJSON("/js/ipo.json");
-
-        let current = [];
-        let upcoming = [];
-
-        if(Array.isArray(data)){
-
-            current = data;
-
-        }else{
-
-            current =
-                Array.isArray(data.ipo)
-                ? data.ipo
-                : [];
-
-            upcoming =
-                Array.isArray(data.future)
-                ? data.future
-                : [];
-        }
-
-
-        const items = [
-            ...current.map(x=>({
-                ...x,
-                status:"Current"
-            })),
-
-            ...upcoming.map(x=>({
-                ...x,
-                status:"Upcoming"
-            }))
-        ];
-
-
-        if(!items.length){
-
-            container.innerHTML =
-                `<p class="loading">
-                    No IPO information available.
-                 </p>`;
-
-            return;
-        }
-
-
-        container.innerHTML =
-            items.slice(0,6).map(item=>`
-
-                <article class="ipo-card">
-
-                    <span class="ipo-status
-                        ${item.status === "Upcoming"
-                        ? "upcoming"
-                        : ""}">
-
-                        ${item.status}
-
-                    </span>
-
-                    <h3>
-                        ${escapeHTML(
-                            item.Name ||
-                            item.name ||
-                            item.company ||
-                            "Public Issue"
-                        )}
-                    </h3>
-
-                    <p>
-
-                        Opening:
-                        ${formatDate(
-                            item.openingDate
-                        )}
-
-                        <br>
-
-                        Closing:
-                        ${formatDate(
-                            item.closingDate ||
-                            item.lastClosingDate
-                        )}
-
-                    </p>
-
-                </article>
-
-            `).join("");
-
-    }
-
-    catch(error){
-
-        container.innerHTML =
-            `<p class="error">
-                IPO information unavailable.
-             </p>`;
-
-        console.error(error);
-    }
-}
-
-
-/* =================================
-   INITIALIZE
-================================= */
-
-document.getElementById("year").textContent =
-    new Date().getFullYear();
-
-
-loadArticles();
-loadCommercialBanks();
-loadDevelopmentBanks();
-loadIPO();
+calculateRevenue();
 
 </script>
 
 </body>
 </html>
-```
-
-### One important change I recommend
-
-For this homepage, upgrade your `articles.json` from the basic version to something like:
-
-```json
-[
-  {
-    "title": "Bank Guarantee in Nepal",
-    "description": "Complete guide to bank guarantee in Nepal, including types, validity, purpose and important banking concepts.",
-    "category": "Banking",
-    "url": "/article/bankguarantee",
-    "date": "2026-09-01",
-    "updated": "2026-09-05",
-    "image": "/images/bank-guarantee.jpg",
-    "featured": true,
-    "tags": ["Bank Guarantee", "Banking", "Nepal"]
-  }
-]
-
