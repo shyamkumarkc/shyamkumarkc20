@@ -56,40 +56,53 @@
     "bankname": "NMB Bank Limited"
   },
   {
-    "year": "2019","Website": "www.nimb.com.np",
-	  "links": "/banking/nepalinvestmentmegabank.html",
-	  "IMG": "https://shyamkumarkc20.com.np/logo/nimb.png",
+    "year": "2019",
+	"Website": "www.nimb.com.np",
+	"links": "/banking/nepalinvestmentmegabank.html",
+	"IMG": "https://shyamkumarkc20.com.np/logo/nimb.png",
     "bankname": "Nepal Investment Mega Bank Limited (Former Mega)"
   },
   {
-    "year": "2020","Website": "www.nmb.com.np",
-	  "IMG": "https://shyamkumarkc20.com.np/logo/nmb.png",
+    "year": "2020",
+	"Website": "www.nmb.com.np",
+	"IMG": "https://shyamkumarkc20.com.np/logo/nmb.png",
     "bankname": "NMB Bank Limited"
   },
   {
-    "year": "2021","Website": "www.nmb.com.np",
-	  "IMG": "https://shyamkumarkc20.com.np/logo/nmb.png",
+    "year": "2021",
+	"Website": "www.nmb.com.np",
+	"IMG": "https://shyamkumarkc20.com.np/logo/nmb.png",
     "bankname": "NMB Bank Limited"
   },
   {
-    "year": "2022","Website": "www.nimb.com.np",
-	  "links": "/banking/nepalinvestmentmegabank.html",
-	  "IMG": "https://shyamkumarkc20.com.np/logo/nimb.png",
+    "year": "2022", 
+	"Website": "www.nimb.com.np",
+	"links": "/banking/nepalinvestmentmegabank.html",
+	"IMG": "https://shyamkumarkc20.com.np/logo/nimb.png",
     "bankname": "Nepal Investment Mega Bank Limited"
   },
   {
-    "year": "2023","Website": "www.prabhubank.com" ,
-	  "IMG": "https://shyamkumarkc20.com.np/logo/prvu.png",
+    "year": "2023",
+	"Website": "www.prabhubank.com",
+	"IMG": "https://shyamkumarkc20.com.np/logo/prvu.png",
     "bankname": "Prabhu Bank Limited"
   },
   {
-    "year": "2024","Website": "www.ctznbank.com" ,
-	  "IMG": "https://shyamkumarkc20.com.np/logo/czbil.jpeg",
+    "year": "2024", 
+	  "Website": "www.ctznbank.com",
+	"IMG": "https://shyamkumarkc20.com.np/logo/czbil.jpeg",
     "bankname": "Citizen International Bank Limited"
   },
   {
-    "year": "2025","Website": "www.ctznbank.com" ,
-	  "IMG": "https://shyamkumarkc20.com.np/logo/czbil.jpeg",
+    "year": "2025",
+	"Website": "www.ctznbank.com",
+	"IMG": "https://shyamkumarkc20.com.np/logo/czbil.jpeg",
     "bankname": "Citizen International Bank Limited"
+  },
+  {
+    "year": "2026",
+	"Website": "www.adbl.gov.np",
+	"IMG": "https://shyamkumarkc20.com.np/logo/adbl.jpg",
+    "bankname": "Agricultural Development Bank Limited"
   }
 ]
