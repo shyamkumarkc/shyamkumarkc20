@@ -13,7 +13,7 @@
     "Location": "Begadawar (Dhanusha)",
     "Capacity": "10.00",
     "Commissioned": "2021",
-    "Owner": "Eco Power Development Pvt. Ltd"
+    "Owner": "Eco Power Development Private Limited"
   },
   {
     "SNo": "3",
@@ -21,7 +21,7 @@
     "Location": "Dhanusha District",
     "Capacity": "10.00",
     "Commissioned": "2022",
-    "Owner": "Eco Global Power Development Pvt. Ltd"
+    "Owner": "Eco Global Power Development Private Limited"
   },
   {
     "SNo": "4",
@@ -29,7 +29,7 @@
     "Location": "Raniyapur (Banke)",
     "Capacity": "10.000",
     "Commissioned": "2023",
-    "Owner": "Pure Energy Ltd"
+    "Owner": "Pure Energy Limited"
   },
   {
     "SNo": "5",
@@ -37,7 +37,7 @@
     "Location": "Raniyapur (Banke)",
     "Capacity": "10.00",
     "Commissioned": "2024",
-    "Owner": "Pure Energy Ltd"
+    "Owner": "Pure Energy Limited"
   },
   {
     "SNo": "6",
@@ -53,7 +53,7 @@
     "Location": "Rupandehi",
     "Capacity": "8.50",
     "Commissioned": "2020",
-    "Owner": "Ridi Power Company Ltd."
+    "Owner": "Ridi Power Company Limited"
   },
   {
     "SNo": "8",
@@ -61,7 +61,7 @@
     "Location": "Banigama (Morang)",
     "Capacity": "6.80",
     "Commissioned": "2023",
-    "Owner": "G I Solar Pvt. Ltd,"
+    "Owner": "G I Solar Private Limited"
   },
   {
     "SNo": "9",
@@ -69,7 +69,7 @@
     "Location": "Khairenitar (Tanahu)",
     "Capacity": "5.000",
     "Commissioned": "2021",
-    "Owner": "Solar Farm Pvt. Ltd."
+    "Owner": "Solar Farm Private Limited"
   },
   {
     "SNo": "10",
@@ -77,7 +77,7 @@
     "Location": "Pratappur (Nawalparasi)",
     "Capacity": "5.00",
     "Commissioned": "2022",
-    "Owner": "National Solar Power Company PVt. Ltd."
+    "Owner": "National Solar Power Company Private Limited"
   },
   {
     "SNo": "11",
@@ -85,7 +85,7 @@
     "Location": "Rupakot (Kaski)",
     "Capacity": "4.40",
     "Commissioned": "2022",
-    "Owner": "Nepal Solar Farm Ltd."
+    "Owner": "Nepal Solar Farm Limited"
   },
   {
     "SNo": "12",
@@ -93,7 +93,7 @@
     "Location": "Rautahat District",
     "Capacity": "4.00",
     "Commissioned": "2021",
-    "Owner": "Api Power Company Pvt. Ltd"
+    "Owner": "Api Power Company Private Limited"
   },
   {
     "SNo": "13",
@@ -101,7 +101,7 @@
     "Location": "Dhalkebar (Dhanusha)",
     "Capacity": "3.00",
     "Commissioned": "2022",
-    "Owner": "Sagarmatha Energy &amp; Construction Pvt. Ltd."
+    "Owner": "Sagarmatha Energy &amp; Construction Private Limited"
   },
   {
     "SNo": "14",
@@ -109,7 +109,7 @@
     "Location": "Nawalparasi District",
     "Capacity": "2.00",
     "Commissioned": "2023",
-    "Owner": "Saurya Bidhyut Power Pvt. Ltd"
+    "Owner": "Saurya Bidhyut Power Private Limited"
   },
   {
     "SNo": "15",
@@ -117,7 +117,7 @@
     "Location": "Ramnagar (Nawalparasi)",
     "Capacity": "1.00",
     "Commissioned": "2018",
-    "Owner": "Surya Power Company P. Ltd."
+    "Owner": "Surya Power Company P. Limited"
   },
   {
     "SNo": "16",
@@ -125,7 +125,7 @@
     "Location": "Dhalkebar (Dhanusha)",
     "Capacity": "1.00",
     "Commissioned": "2022",
-    "Owner": "Api Power Company Ltd."
+    "Owner": "Api Power Company Limited"
   },
   {
     "SNo": "17",
@@ -133,7 +133,7 @@
     "Location": "Simara",
     "Capacity": "1.00",
     "Commissioned": "2022",
-    "Owner": "Api Power Company Ltd."
+    "Owner": "Api Power Company Limited"
   },
   {
     "SNo": "18",
@@ -141,6 +141,6 @@
     "Location": "Bungamati (Lalitpur)",
     "Capacity": "0.68",
     "Commissioned": "2011",
-    "Owner": "Katthmandu Upatyaka Khanepani Byawasthapan Board"
+    "Owner": "Kathmandu Upatyaka Khanepani Byawasthapan Board"
   }
 ]
