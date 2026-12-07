@@ -1,0 +1,1692 @@
+[
+  {
+    "SNo": "1",
+    "Name": "Upper Tamakoshi Project",
+    "Province": "Bagmati",
+    "Location": "Dolakha District",
+    "Capacity": "456.000",
+    "Commissioned": "2021",
+    "Owner": "NEA",
+    "": ""
+  },
+  {
+    "SNo": "2",
+    "Name": "Kaligandaki A Hydroelectric Power Station",
+    "Province": "Gandaki",
+    "Location": "Syangja",
+    "Capacity": "144.000",
+    "Commissioned": "2002",
+    "Owner": "NEA",
+    "": ""
+  },
+  {
+    "SNo": "3",
+    "Name": "Rasuwagadi Hydropower Project",
+    "Province": "Bagmati",
+    "Location": "Rasuwa District",
+    "Capacity": "111.000",
+    "Commissioned": "2024",
+    "Owner": "Chilime Hydropower Company Limited (CHPCL) and NEA",
+    "": ""
+  },
+  {
+    "SNo": "4",
+    "Name": "Solukhola Dudhkoshi Hydropower Project",
+    "Province": "Koshi",
+    "Location": "Solukhumbu",
+    "Capacity": "86.000",
+    "Commissioned": "2023 AD",
+    "Owner": "Sahas Urja Ltd",
+    "": ""
+  },
+  {
+    "SNo": "5",
+    "Name": "Likhu -1",
+    "Province": "Bagmati",
+    "Location": "Gumdel (Ramechhap District)",
+    "Capacity": "77.000",
+    "Commissioned": "2024",
+    "Owner": "Pan Himay Energy Ltd",
+    "": ""
+  },
+  {
+    "SNo": "6",
+    "Name": "Middle Tamor",
+    "Province": "Koshi",
+    "Location": "Hangdeva, Khokling, Phurumbu, Sawadin (Taplejung)",
+    "Capacity": "73.000",
+    "Commissioned": "2024",
+    "Owner": "Sanima Middle Tamor Hydropower Ltd",
+    "": ""
+  },
+  {
+    "SNo": "7",
+    "Name": "Nilgiri Khola-II Cascade Project",
+    "Province": "Gandaki",
+    "Location": "Narchyang (Myagdi)",
+    "Capacity": "71.000",
+    "Commissioned": "2024",
+    "Owner": "Nilgirikhola Hydropower Company Limited",
+    "": ""
+  },
+  {
+    "SNo": "8",
+    "Name": "Middle Marsyangdi Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Lamjung District",
+    "Capacity": "70.000",
+    "Commissioned": "2008",
+    "Owner": "NEA",
+    "": ""
+  },
+  {
+    "SNo": "9",
+    "Name": "Marsyangdi Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Tanahun",
+    "Capacity": "69.000",
+    "Commissioned": "1989",
+    "Owner": "NEA",
+    "": ""
+  },
+  {
+    "SNo": "10",
+    "Name": "Kulekhani I",
+    "Province": "Bagmati",
+    "Location": "Makwanpur",
+    "Capacity": "60.000",
+    "Commissioned": "1982",
+    "Owner": "NEA",
+    "": ""
+  },
+  {
+    "SNo": "11",
+    "Name": "Khimti I Hydropower Plant",
+    "Province": "Bagmati",
+    "Location": "Dolkha",
+    "Capacity": "60.000",
+    "Commissioned": "2000",
+    "Owner": "Himal Power Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "12",
+    "Name": "Upper Trishuli 3A Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Rasuwa District",
+    "Capacity": "60.000",
+    "Commissioned": "2019",
+    "Owner": "NEA",
+    "": ""
+  },
+  {
+    "SNo": "13",
+    "Name": "Likhu -2",
+    "Province": "Koshi",
+    "Location": "Gumdel (Ramechhap) Chaulakharka (Waula) (Solukhumbu)",
+    "Capacity": "55.000",
+    "Commissioned": "2023",
+    "Owner": "Global Hydropower Associate Ltd",
+    "": ""
+  },
+  {
+    "SNo": "14",
+    "Name": "Super Dordi Kha Hydropower Project",
+    "Province": "Bagmati",
+    "Location": "Dhodeni, Faleni (Lamjung)",
+    "Capacity": "54.000",
+    "Commissioned": "2023",
+    "Owner": "Peoples Hydropower Company Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "15",
+    "Name": "Likhu-4",
+    "Province": "Bagmati",
+    "Location": "Ragani, Pokli (Okhaldhunga) Saibu, Bijulikot,Naga Daha, Tilpung (Ramechhap)",
+    "Capacity": "52.400",
+    "Commissioned": "2021",
+    "Owner": "Green Ventures Ltd",
+    "": ""
+  },
+  {
+    "SNo": "16",
+    "Name": "Likhu Khola 'A'",
+    "Province": "Koshi",
+    "Location": "Chaulakharka(Waula), Goli (Solukhumbu)",
+    "Capacity": "51.000",
+    "Commissioned": "2022",
+    "Owner": "Numbur Himalaya Hydropower Ltd",
+    "": ""
+  },
+  {
+    "SNo": "17",
+    "Name": "Upper Marsyangdi A Hydroelectric Station",
+    "Province": "Gandaki",
+    "Location": "Lamjung Marsyangdi Rural Municipality",
+    "Capacity": "50.000",
+    "Commissioned": "2016",
+    "Owner": "SSPC, Power China",
+    "": "[14]"
+  },
+  {
+    "SNo": "18",
+    "Name": "Bhote Koshi Power Plant (Upper Bhote Koshi)",
+    "Province": "Bagmati",
+    "Location": "Sindhupalchowk",
+    "Capacity": "45.000",
+    "Commissioned": "2001",
+    "Owner": "Bhote Koshi Power Company Private Limited (BKPC)",
+    "": "[15]"
+  },
+  {
+    "SNo": "19",
+    "Name": "Super Madi",
+    "Province": "Gandaki",
+    "Location": "Namarjung, Parche, Saimrang, Kalika (Kaski)",
+    "Capacity": "44.000",
+    "Commissioned": "2023",
+    "Owner": "Himal Hydro and General Construction Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "20",
+    "Name": "Sanjen",
+    "Province": "Bagmati",
+    "Location": "Chilime (Rasuwa)",
+    "Capacity": "42.500",
+    "Commissioned": "2024",
+    "Owner": "Sanjen Jalvidyut Co.",
+    "": ""
+  },
+  {
+    "SNo": "21",
+    "Name": "Mristi Khola",
+    "Province": "Gandaki",
+    "Location": "Dana, Narchyang (Myagdi)",
+    "Capacity": "42.000",
+    "Commissioned": "2021",
+    "Owner": "Mountain Energy Nepal Limited",
+    "": ""
+  },
+  {
+    "SNo": "22",
+    "Name": "Upper Chameliya HP",
+    "Province": "Sudurpashchim",
+    "Location": "Tapoban, Latinath, Guljar, Sitaula (Darchula)",
+    "Capacity": "40.000",
+    "Commissioned": "2023",
+    "Owner": "Api Power Co. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "23",
+    "Name": "Upper Kalangad",
+    "Province": "Karnali",
+    "Location": "Dahabagar, Khiratadi (Bajhang)",
+    "Capacity": "38.460",
+    "Commissioned": "2023",
+    "Owner": "Sani Gad Hydro pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "24",
+    "Name": "Nilgiri Khola",
+    "Province": "Gandaki",
+    "Location": "Narchyang (Myagdi)",
+    "Capacity": "38.000",
+    "Commissioned": "2024",
+    "Owner": "Nilgiri Khola Hydropower Company Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "25",
+    "Name": "Upper Balephi A",
+    "Province": "Bagmati",
+    "Location": "Golche, Pangtang, Dhumthang (Sindhupalchok)",
+    "Capacity": "36.000",
+    "Commissioned": "2022",
+    "Owner": "Balephi Hydropower Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "26",
+    "Name": "Kulekhani II",
+    "Province": "Bagmati",
+    "Location": "Makwanpur",
+    "Capacity": "32.000",
+    "Commissioned": "1986",
+    "Owner": "NEA",
+    "": "[16]"
+  },
+  {
+    "SNo": "27",
+    "Name": "Chameliya Khola Hydropower Station",
+    "Province": "Sudurpashchim",
+    "Location": "Darchula",
+    "Capacity": "30.000",
+    "Commissioned": "2018",
+    "Owner": "NEA",
+    "": ""
+  },
+  {
+    "SNo": "28",
+    "Name": "Nyadi Khola",
+    "Province": "Gandaki",
+    "Location": "Bahundada, Bhulbhule (Lamjung)",
+    "Capacity": "30.000",
+    "Commissioned": "2022",
+    "Owner": "Nyadi Hydropower Limited",
+    "": ""
+  },
+  {
+    "SNo": "29",
+    "Name": "Lower Likhu",
+    "Province": "Bagmati",
+    "Location": "Tarkerabari, Yasam, Gamanamatar (Okhaldhunga)Bijulikot, Gothgau (Ramechhap)",
+    "Capacity": "28.100",
+    "Commissioned": "2022",
+    "Owner": "Swaita Ganga Hydropower and Construction Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "30",
+    "Name": "Dordi Khola",
+    "Province": "Gandaki",
+    "Location": "Archalbot, Chiti, Dhodeni, Nauthar, Shree Banjyang, Udipur (Lamjung)",
+    "Capacity": "27.000",
+    "Commissioned": "2022",
+    "Owner": "Himalaya Power Partner Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "31",
+    "Name": "Upper Madi Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Kaski District",
+    "Capacity": "25.000",
+    "Commissioned": "2017",
+    "Owner": "Madi Power Pvt Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "32",
+    "Name": "Kabeli B1 Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Panchthar District",
+    "Capacity": "25.000",
+    "Commissioned": "2019",
+    "Owner": "Arun Kabeli Power Limited",
+    "": "[17]"
+  },
+  {
+    "SNo": "33",
+    "Name": "Upper Dordi A HEP",
+    "Province": "Gandaki",
+    "Location": "Dhodeni, Faleni (Lamjung)",
+    "Capacity": "25.000",
+    "Commissioned": "2022",
+    "Owner": "Liberty Energy Hydropower Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "34",
+    "Name": "Singati Khola Hydropower Project",
+    "Province": "Bagmati",
+    "Location": "Babare, Laduk, Lamidada (Dolakha)",
+    "Capacity": "25.000",
+    "Commissioned": "2021",
+    "Owner": "Singati Hydro Energy Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "35",
+    "Name": "Seti Khola HPP",
+    "Province": "Gandaki",
+    "Location": "Ghachok, Machhapuchchhre, Purachaur, Sardikhola (Kaski)",
+    "Capacity": "25.000",
+    "Commissioned": "2024",
+    "Owner": "Vision Lumbini Urja Company Limited",
+    "": ""
+  },
+  {
+    "SNo": "36",
+    "Name": "Trishuli Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Nuwakot",
+    "Capacity": "24.000",
+    "Commissioned": "1967",
+    "Owner": "NEA(Initially installed capacity was 21 MW, rehabilitated in 1995)",
+    "": "[12]"
+  },
+  {
+    "SNo": "37",
+    "Name": "Solu Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Solukhumbu District",
+    "Capacity": "23.500",
+    "Commissioned": "2020",
+    "Owner": "Upper Solu Hydroelectric Company Pvt Ltd",
+    "": ""
+  },
+  {
+    "SNo": "38",
+    "Name": "Upper Chaku A",
+    "Province": "Bagmati",
+    "Location": "Marbin, Fulpingkatti (Sindhupalchok)",
+    "Capacity": "22.200",
+    "Commissioned": "2021",
+    "Owner": "Shiva Sri Hydropower Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "39",
+    "Name": "Lower Hewa Khola Hydropower Project",
+    "Province": "Koshi",
+    "Location": "Panchthar District",
+    "Capacity": "22.100",
+    "Commissioned": "2013",
+    "Owner": "Mountain Hydro Nepal Limited",
+    "": "[17][18]"
+  },
+  {
+    "SNo": "40",
+    "Name": "Mai Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Illam",
+    "Capacity": "22.000",
+    "Commissioned": "2014",
+    "Owner": "Sanima Hydropower",
+    "": ""
+  },
+  {
+    "SNo": "41",
+    "Name": "Chilime Hydropower Plant",
+    "Province": "Bagmati",
+    "Location": "Rasuwa",
+    "Capacity": "22.000",
+    "Commissioned": "2003",
+    "Owner": "Chilime Hydropower Company Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "42",
+    "Name": "Bagmati Nadi Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Makawanpur District",
+    "Capacity": "22.000",
+    "Commissioned": "2019",
+    "Owner": "Mandu Hydropower Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "43",
+    "Name": "Lower Hewa Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Panchthar District",
+    "Capacity": "21.600",
+    "Commissioned": "2019",
+    "Owner": "Mountain Hydro Nepal (P.) Ltd",
+    "": ""
+  },
+  {
+    "SNo": "44",
+    "Name": "Lower Modi Khola",
+    "Province": "Gandaki",
+    "Location": "Durlung, Deurali, Ramja, Tilahar (Parbat)",
+    "Capacity": "20.000",
+    "Commissioned": "2021",
+    "Owner": "Modi Energy Pvt. Ltd",
+    "": "[17]"
+  },
+  {
+    "SNo": "45",
+    "Name": "Upper Solu Khola HPP",
+    "Province": "Koshi",
+    "Location": "Beni, Salleri (Solukhumbu)",
+    "Capacity": "19.800",
+    "Commissioned": "2023",
+    "Owner": "Beni Hydropower Project",
+    "": ""
+  },
+  {
+    "SNo": "46",
+    "Name": "Middle Modi",
+    "Province": "Gandaki",
+    "Location": "Deupurkot, Tilahar (Parbat)",
+    "Capacity": "18.000",
+    "Commissioned": "2022",
+    "Owner": "Middle Modi Hydropower Limited",
+    "": ""
+  },
+  {
+    "SNo": "47",
+    "Name": "Kalanga",
+    "Province": "Karnali",
+    "Location": "Sunkuda, Khiratadi, Banjh (Bajhang)",
+    "Capacity": "15.330",
+    "Commissioned": "2023",
+    "Owner": "Kalanga Hydropower P Ltd",
+    "": ""
+  },
+  {
+    "SNo": "48",
+    "Name": "Gandak Hydropower Station",
+    "Province": "Lumbini",
+    "Location": "Nawalparasi",
+    "Capacity": "15.000",
+    "Commissioned": "1979",
+    "Owner": "NEA",
+    "": "[12]"
+  },
+  {
+    "SNo": "49",
+    "Name": "Hewa Khola A Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Panchthar District",
+    "Capacity": "14.900",
+    "Commissioned": "2017",
+    "Owner": "Panchthar Power Company Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "50",
+    "Name": "Maya Khola Hydropower Project",
+    "Province": "Bagmati",
+    "Location": "Mamling, Madi Rambeni, Baneswor (Sankhuwasabha)",
+    "Capacity": "14.900",
+    "Commissioned": "2023",
+    "Owner": "Maya Khola Hydropower Company Ltd",
+    "": ""
+  },
+  {
+    "SNo": "51",
+    "Name": "Modi Khola Hydroelectric Power Plant",
+    "Province": "Gandaki",
+    "Location": "Parbat",
+    "Capacity": "14.800",
+    "Commissioned": "2000",
+    "Owner": "NEA",
+    "": "[12]"
+  },
+  {
+    "SNo": "52",
+    "Name": "Upper Sanjen",
+    "Province": "Bagmati",
+    "Location": "Chilime (Rasuwa)",
+    "Capacity": "14.800",
+    "Commissioned": "2023",
+    "Owner": "Sanjen Jalvidhyut Co",
+    "": ""
+  },
+  {
+    "SNo": "53",
+    "Name": "Upper Mailun Khola",
+    "Province": "Bagmati",
+    "Location": "Gatlang, Haku, Dandagoun (Rasuwa)",
+    "Capacity": "14.300",
+    "Commissioned": "2024",
+    "Owner": "Upper Mailung Khola Hydropower Limited",
+    "": ""
+  },
+  {
+    "SNo": "54",
+    "Name": "Devighat Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Nuwakot",
+    "Capacity": "14.100",
+    "Commissioned": "1984",
+    "Owner": "NEA",
+    "": "[12]"
+  },
+  {
+    "SNo": "55",
+    "Name": "Ghar Khola",
+    "Province": "Gandaki",
+    "Location": "Shikha (Myagdi)",
+    "Capacity": "14.000",
+    "Commissioned": "2023",
+    "Owner": "Myagdi Hydropower Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "56",
+    "Name": "Kulekhani III",
+    "Province": "Bagmati",
+    "Location": "Makawanpur",
+    "Capacity": "14.000",
+    "Commissioned": "2019[19]",
+    "Owner": "NEA",
+    "": "[20]"
+  },
+  {
+    "SNo": "",
+    "Name": "Super Kabeli Khola A HEP",
+    "Province": "Koshi",
+    "Location": "Taplejung",
+    "Capacity": "13.500",
+    "Commissioned": "2024",
+    "Owner": "Snow River Ltd",
+    "": ""
+  },
+  {
+    "SNo": "57",
+    "Name": "Madkyu Khola Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Kaski",
+    "Capacity": "13.000",
+    "Commissioned": "2018",
+    "Owner": "Silkes Hydropower Pvt. Ltd.\nJungey Hydropower Pvt. Ltd.\n",
+    "": ""
+  },
+  {
+    "SNo": "58",
+    "Name": "Madkyu Khola Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Kaski District",
+    "Capacity": "13.000",
+    "Commissioned": "2018",
+    "Owner": "Silkes Hydropower Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "59",
+    "Name": "Dordi-1",
+    "Province": "Gandaki",
+    "Location": "Chiti, Bansar, Dhodeni, Faleni (Lamjung)",
+    "Capacity": "12.00",
+    "Commissioned": "2022",
+    "Owner": "Dordi Khola Jalvidyut Company Limited",
+    "": ""
+  },
+  {
+    "SNo": "60",
+    "Name": "Dudhkunda Khola HEP",
+    "Province": "Koshi",
+    "Location": "Beni, Takasindu (Solukhumbu)",
+    "Capacity": "12.00",
+    "Commissioned": "2024",
+    "Owner": "Mount Everest Power Development P. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "61",
+    "Name": "Jhimruk Khola Hydropower Station",
+    "Province": "Lumbini",
+    "Location": "Pyuthan",
+    "Capacity": "12.500",
+    "Commissioned": "1994",
+    "Owner": "Butwal Power Company Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "62",
+    "Name": "Namarjun Madi",
+    "Province": "Gandaki",
+    "Location": "Namarjung, Sildujure (Kaski)",
+    "Capacity": "12.000",
+    "Commissioned": "2020",
+    "Owner": "Himalayan Hydropower Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "63",
+    "Name": "Upper Khimti",
+    "Province": "Bagmati",
+    "Location": "Chuchure (Ramechhap)",
+    "Capacity": "12.000",
+    "Commissioned": "2022",
+    "Owner": "Himalaya Urja Bikas Co. Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "64",
+    "Name": "Upper Mai Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Illam District",
+    "Capacity": "12.000",
+    "Commissioned": "2016",
+    "Owner": "Mai Valley Hydropower P Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "65",
+    "Name": "Thapa Khola Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Mustang",
+    "Capacity": "11.200",
+    "Commissioned": "2018",
+    "Owner": "Mount Kailash Energy Co. Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "66",
+    "Name": "Sunigad HEP",
+    "Province": "Sudurpashchim",
+    "Location": "Bajhang, Sunikot",
+    "Capacity": "11.050",
+    "Commissioned": "2022",
+    "Owner": "Omega EnergyDeveloper Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "67",
+    "Name": "Lower Khare",
+    "Province": "Bagmati",
+    "Location": "Bulung, Chankhu, Khare, Suriti (Dolakha)",
+    "Capacity": "11.000",
+    "Commissioned": "2021",
+    "Owner": "Universal Power Company P. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "68",
+    "Name": "Sanigad",
+    "Province": "Karnali",
+    "Location": "Kaphalaseri, Pipalkot (Bajhang)",
+    "Capacity": "10.700",
+    "Commissioned": "2023",
+    "Owner": "Bungal Hydro Ltd",
+    "": ""
+  },
+  {
+    "SNo": "69",
+    "Name": "Down Piluwa",
+    "Province": "Koshi",
+    "Location": "Baneswor, Ankhibhui, Mamling (Sankhuwasabha)",
+    "Capacity": "10.300",
+    "Commissioned": "2023",
+    "Owner": "River Falls Hydropower Development P. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "70",
+    "Name": "Sunkoshi Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Sindhupalchowk",
+    "Capacity": "10.050",
+    "Commissioned": "1972",
+    "Owner": "NEA",
+    "": "[12]"
+  },
+  {
+    "SNo": "71",
+    "Name": "Lower Modi I",
+    "Province": "Lumbini",
+    "Location": "Parbat",
+    "Capacity": "10.000",
+    "Commissioned": "2012",
+    "Owner": "United Modi Hydropower Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "72",
+    "Name": "Makari Gad",
+    "Province": "Sudurpashchim",
+    "Location": "Guljar, Khandeswori (Darchula)",
+    "Capacity": "10.000",
+    "Commissioned": "2023",
+    "Owner": "Makarigad Hydropower Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "73",
+    "Name": "Sipring Khola Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Dolakha District",
+    "Capacity": "10.000",
+    "Commissioned": "2013",
+    "Owner": "Synergy Power Development P Ltd",
+    "": ""
+  },
+  {
+    "SNo": "74",
+    "Name": "Kabeli B1 Cascade HPP",
+    "Province": "Koshi",
+    "Location": "Ambarpur, Nagi (Panchthar)",
+    "Capacity": "9.940",
+    "Commissioned": "2022",
+    "Owner": "Arun Valley Hydropower Development Company Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "75",
+    "Name": "Iwa Khola Hydropower Project",
+    "Province": "Koshi",
+    "Location": "Taplejung district",
+    "Capacity": "9.900",
+    "Commissioned": "2015",
+    "Owner": "Rairang Hydropower Development Company Ltd",
+    "": "[17]"
+  },
+  {
+    "SNo": "76",
+    "Name": "Upper Ingwa Khola",
+    "Province": "Koshi",
+    "Location": "Taplejung",
+    "Capacity": "9.700",
+    "Commissioned": "2024",
+    "Owner": "Ingwa Hydopower Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "77",
+    "Name": "Super Mai-A Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Ilam District",
+    "Capacity": "9.600",
+    "Commissioned": "2020",
+    "Owner": "Sagarmatha Jalbidhyut Company P. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "78",
+    "Name": "Mai Beni HPP",
+    "Province": "Koshi",
+    "Location": "Namsaling, Soyang, Goduk (Ilam)",
+    "Capacity": "9.510",
+    "Commissioned": "2021",
+    "Owner": "Samling Power company Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "79",
+    "Name": "Mid Solu Khola HEP",
+    "Province": "Koshi",
+    "Location": "Solukhumbu, Gora Khami, Salleri",
+    "Capacity": "9.500",
+    "Commissioned": "2022",
+    "Owner": "Mid Solu Hydropower Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "80",
+    "Name": "Super Chepe HEP",
+    "Province": "Gandaki",
+    "Location": "Gorkha",
+    "Capacity": "9.050",
+    "Commissioned": "2024",
+    "Owner": "Ridge Line Energy Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "81",
+    "Name": "Andhi Khola Hydropower Station",
+    "Province": "Lumbini",
+    "Location": "Syangja",
+    "Capacity": "9.400",
+    "Commissioned": "1991",
+    "Owner": "Butwal Power Company Ltd.(Initially installed capacity was 5.1 MW, rehabilitated in 2016)",
+    "": ""
+  },
+  {
+    "SNo": "82",
+    "Name": "Rudi A Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Kaski District",
+    "Capacity": "8.800",
+    "Commissioned": "2019",
+    "Owner": "Bindhabasini Hydropower Development Company Pvt. Ltd",
+    "": "[17]"
+  },
+  {
+    "SNo": "83",
+    "Name": "Chepe Khola Small HEP",
+    "Province": "Gandaki",
+    "Location": "Kharibot (Gorkha), Dudhpokhari (Lamjung)",
+    "Capacity": "8.630",
+    "Commissioned": "2022",
+    "Owner": "Aashutosh Investment Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "84",
+    "Name": "Nau Gad Khola Hydropower Station",
+    "Province": "Sudurpashchim",
+    "Location": "Darchula District",
+    "Capacity": "8.500",
+    "Commissioned": "2015",
+    "Owner": "Api Power Company Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "85",
+    "Name": "Upper Hewa HPP",
+    "Province": "Koshi",
+    "Location": "Jaljala, Siddhapokhari (Sankhuwasabha)",
+    "Capacity": "8.500",
+    "Commissioned": "2022",
+    "Owner": "Upper Hewa Khola Hydropower Company Pvt Ltd",
+    "": ""
+  },
+  {
+    "SNo": "86",
+    "Name": "Mai Cascade Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Ilam District",
+    "Capacity": "8.000",
+    "Commissioned": "2018",
+    "Owner": "Himal Dolkha Hydropower Company Pvt Ltd",
+    "": ""
+  },
+  {
+    "SNo": "87",
+    "Name": "Taksar Pikhuwa",
+    "Province": "Koshi",
+    "Location": "Kota, Mane Bhanjyang, Taksar, Dalgaun (Bhojpur)",
+    "Capacity": "8.000",
+    "Commissioned": "2021",
+    "Owner": "Taksar Pikhuwa Khola Hydropower Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "88",
+    "Name": "Upper Naugad Gad Hydropower Station",
+    "Province": "Sudurpashchim",
+    "Location": "Darchula District",
+    "Capacity": "8.000",
+    "Commissioned": "2019",
+    "Owner": "Api Power Company Ltd.",
+    "": "[17]"
+  },
+  {
+    "SNo": "89",
+    "Name": "Super Mai Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Ilam District",
+    "Capacity": "7.800",
+    "Commissioned": "2018",
+    "Owner": "Supermai Hydropower Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "90",
+    "Name": "Jogmai Khola Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Ilam District",
+    "Capacity": "7.600",
+    "Commissioned": "2017",
+    "Owner": "Sanvi Energy Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "91",
+    "Name": "Indrawati III Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Sindhupalchowk",
+    "Capacity": "7.500",
+    "Commissioned": "2002",
+    "Owner": "National Hydropower Co. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "92",
+    "Name": "Upper Khorunga Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Terhathum District",
+    "Capacity": "7.500",
+    "Commissioned": "2020",
+    "Owner": "Terhathum Power Company Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "93",
+    "Name": "Upper Midim Khola SHP",
+    "Province": "Gandaki",
+    "Location": "Bhujung (Lamjung)",
+    "Capacity": "7.500",
+    "Commissioned": "2024",
+    "Owner": "Bhujung Hydro Power Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "94",
+    "Name": "Yambaling Khola",
+    "Province": "Bagmati",
+    "Location": "Gumba, Golche (Sindhupalchok)",
+    "Capacity": "7.271",
+    "Commissioned": "2024",
+    "Owner": "Yambaling Hydropower Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "95",
+    "Name": "Sapsup Khola Small Hydro Electric Project",
+    "Province": "Koshi",
+    "Location": "Batase, Chhorambu, Rajapani (Khotang)",
+    "Capacity": "7.151",
+    "Commissioned": "2022",
+    "Owner": "Three Star Hydro Power Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "96",
+    "Name": "Ankhu Khola-1 Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Dhading District",
+    "Capacity": "7.000",
+    "Commissioned": "2013",
+    "Owner": "Ankhu Jalvidut Co. Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "97",
+    "Name": "Chepe Khola HEP",
+    "Province": "Gandaki",
+    "Location": "Thalajung, Kerabari (Gorkha)",
+    "Capacity": "7.000",
+    "Commissioned": "2024",
+    "Owner": "Champawati Hydro Power P. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "98",
+    "Name": "Suri Khola",
+    "Province": "Bagmati",
+    "Location": "Chankhu (Dolakha)",
+    "Capacity": "7.000",
+    "Commissioned": "2022",
+    "Owner": "Suri Khola Hydropower Pvt Ltd",
+    "": ""
+  },
+  {
+    "SNo": "99",
+    "Name": "Upper Khimti II",
+    "Province": "Bagmati",
+    "Location": "Chuchure (Ramechhap)",
+    "Capacity": "7.000",
+    "Commissioned": "2022",
+    "Owner": "Himalaya Urja Bikash Company Limited",
+    "": ""
+  },
+  {
+    "SNo": "100",
+    "Name": "Upper Mardi Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Kaski District",
+    "Capacity": "7.000",
+    "Commissioned": "2019",
+    "Owner": "United Idimardi and R.B. Hydropower Pvt Ltd",
+    "": ""
+  },
+  {
+    "SNo": "101",
+    "Name": "Upper Suri Khola HPP",
+    "Province": "Bagmati",
+    "Location": "Chankhu (Dolakha)",
+    "Capacity": "7.000",
+    "Commissioned": "2023",
+    "Owner": "Makar Jitumaya Hudropower Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "102",
+    "Name": "Molun Khola Small Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Okhaldhunga District",
+    "Capacity": "7.000",
+    "Commissioned": "2018",
+    "Owner": "Molun Hydropower Co. Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "103",
+    "Name": "Rudi Khola-B Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Kaski District",
+    "Capacity": "6.600",
+    "Commissioned": "2020",
+    "Owner": "Bindhyabasini Hydropower Development Co. Pvt Ltd",
+    "": ""
+  },
+  {
+    "SNo": "104",
+    "Name": "Lower Jogmai Khola HPP",
+    "Province": "Koshi",
+    "Location": "Namsaling, Goduk, Panchakanya (Ilam)",
+    "Capacity": "6.20",
+    "Commissioned": "2021",
+    "Owner": "Asian Hydropower Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "105",
+    "Name": "Puwa Khola Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Ilam",
+    "Capacity": "6.20",
+    "Commissioned": "1999",
+    "Owner": "NEA",
+    "": ""
+  },
+  {
+    "SNo": "106",
+    "Name": "Daraudi A Hydropower Plant",
+    "Province": "Gandaki",
+    "Location": "Gorkha District",
+    "Capacity": "6.00",
+    "Commissioned": "2016",
+    "Owner": "Daraundi Kalika Hydro",
+    "": ""
+  },
+  {
+    "SNo": "107",
+    "Name": "Upper Mai-C Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Ilam District",
+    "Capacity": "6.10",
+    "Commissioned": "2017",
+    "Owner": "Mai Valley Hydropower P.L.,",
+    "": ""
+  },
+  {
+    "SNo": "108",
+    "Name": "Upper Phawa HPP",
+    "Province": "Koshi",
+    "Location": "Sikaicha, Tiringe (Taplejung)",
+    "Capacity": "5.80",
+    "Commissioned": "2024",
+    "Owner": "Unitech Hydropower Company Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "109",
+    "Name": "Ghalemdi Khola Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Myagdi District",
+    "Capacity": "5.00",
+    "Commissioned": "2020",
+    "Owner": "Ghalemdi Hydro Limited",
+    "": ""
+  },
+  {
+    "SNo": "110",
+    "Name": "Ghatte Khola",
+    "Province": "Bagmati",
+    "Location": "Marbu (Dolakha)",
+    "Capacity": "5.00",
+    "Commissioned": "2021",
+    "Owner": "Mankamana Engineering HP",
+    "": ""
+  },
+  {
+    "SNo": "111",
+    "Name": "Mailung Khola Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Rasuwa",
+    "Capacity": "5.00",
+    "Commissioned": "2013",
+    "Owner": "Mailun Khola Hydropower Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "112",
+    "Name": "Richet Khola SHP",
+    "Province": "Gandaki",
+    "Location": "Manbu, Kashigaun (Gorkha)",
+    "Capacity": "5.00",
+    "Commissioned": "2021",
+    "Owner": "Richet Jalbidhyut Company Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "113",
+    "Name": "Rukum Gad",
+    "Province": "Karnali",
+    "Location": "Kanda, Sobha (Rukum)",
+    "Capacity": "5.00",
+    "Commissioned": "2023",
+    "Owner": "Rapti Hydro and General Construction Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "114",
+    "Name": "Pikhuwa Khola Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Bhojpur District",
+    "Capacity": "5.00",
+    "Commissioned": "2019",
+    "Owner": "Eastern Hydropower P Ltd",
+    "": ""
+  },
+  {
+    "SNo": "115",
+    "Name": "Phawa khola Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Taplejung District",
+    "Capacity": "5.00",
+    "Commissioned": "2016",
+    "Owner": "Shiwani Hydropower Company",
+    "": ""
+  },
+  {
+    "SNo": "116",
+    "Name": "Siuri Khola Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Lamjung District",
+    "Capacity": "5.00",
+    "Commissioned": "2012",
+    "Owner": "Nyadi Group Pvt Ltd",
+    "": ""
+  },
+  {
+    "SNo": "117",
+    "Name": "Tadi Khola Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Nuwakot District",
+    "Capacity": "5.00",
+    "Commissioned": "2002",
+    "Owner": "Aadi Shakti Bidhut Bikash Co. P. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "118",
+    "Name": "Upper Hugdi Hydropower Station",
+    "Province": "Lumbini",
+    "Location": "Gulmi District",
+    "Capacity": "5.00",
+    "Commissioned": "2015",
+    "Owner": "Ruru Jalbidyut Pariyojana Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "119",
+    "Name": "Lower Tadi",
+    "Province": "Bagmati",
+    "Location": "Balkumari, Samundratar, Sundaradevi, Thaprek (Nuwakot)",
+    "Capacity": "4.993",
+    "Commissioned": "2022",
+    "Owner": "Buddha Bhumi Nepal Hydropower Co. Pvt. ltd.",
+    "": ""
+  },
+  {
+    "SNo": "120",
+    "Name": "Puwa II Hydropower Project",
+    "Province": "Koshi",
+    "Location": "Sakhejung, Maipokhari, Barbote (Ilam)",
+    "Capacity": "4.96",
+    "Commissioned": "2022",
+    "Owner": "Peoples' Power Ltd",
+    "": ""
+  },
+  {
+    "SNo": "121",
+    "Name": "Mardi Khola Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Kaski District",
+    "Capacity": "4.80",
+    "Commissioned": "2010",
+    "Owner": "Gandaki Hydropower Development Co. P. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "123",
+    "Name": "Padam Khola Small Hydropower Station",
+    "Province": "Karnali",
+    "Location": "Dailekh District",
+    "Capacity": "4.80",
+    "Commissioned": "2019",
+    "Owner": "Dolti Power Company P. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "124",
+    "Name": "Upper Piluwa Khola-2 SHP",
+    "Province": "Koshi",
+    "Location": "Mawadin, Siddhakali (Sankhuwasabha)",
+    "Capacity": "4.72",
+    "Commissioned": "2023",
+    "Owner": "Menchhiyam Hydropower P Ltd. Itahari, Sunsari",
+    "": ""
+  },
+  {
+    "SNo": "125",
+    "Name": "Upper Chirkhuwa Khola",
+    "Province": "Koshi",
+    "Location": "Nepaledada, Mulpani, Khartimchcha (Bhojpur)",
+    "Capacity": "4.70",
+    "Commissioned": "2024",
+    "Owner": "Chirkhuwa Hydropower Company Pvt td",
+    "": ""
+  },
+  {
+    "SNo": "126",
+    "Name": "Upper Machha Khola HEP",
+    "Province": "Ganaki",
+    "Location": "Gumda, Laprak (Gorkha)",
+    "Capacity": "4.55",
+    "Commissioned": "2023",
+    "Owner": "Bikash Hydropower Company Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "127",
+    "Name": "Bijayapur-1 Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Kaski District",
+    "Capacity": "4.50",
+    "Commissioned": "2012",
+    "Owner": "Bhagawati Hydropower Development Company",
+    "": ""
+  },
+  {
+    "SNo": "128",
+    "Name": "Hewa Khola",
+    "Province": "Koshi",
+    "Location": "Jaljala, Siddhapokhari (Sankhuwasabha)",
+    "Capacity": "4.455",
+    "Commissioned": "2010",
+    "Owner": "Barun Hydropower Development Co. Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "129",
+    "Name": "Radhi Small Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Lamjung District",
+    "Capacity": "4.40",
+    "Commissioned": "2014",
+    "Owner": "Radhi Bidyut Co. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "130",
+    "Name": "Tungun - Thosne Khola Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Lalitpur District",
+    "Capacity": "4.36",
+    "Commissioned": "2016",
+    "Owner": "Khani Khola Hydropower Company Ltd",
+    "": ""
+  },
+  {
+    "SNo": "131",
+    "Name": "Baramchi Khola Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Sindhupalchok District",
+    "Capacity": "4.20",
+    "Commissioned": "2015",
+    "Owner": "Unique Hydel Pvt Ltd",
+    "": ""
+  },
+  {
+    "SNo": "132",
+    "Name": "Khudi Khola Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Lamjung District",
+    "Capacity": "4.00",
+    "Commissioned": "2006",
+    "Owner": "Khudi Hydropower Limited",
+    "": "[10]"
+  },
+  {
+    "SNo": "133",
+    "Name": "Puwa Khola-1 Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Ilam District",
+    "Capacity": "4.00",
+    "Commissioned": "2017",
+    "Owner": "Puwa Khola &ndash; 1 Hydropower Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "134",
+    "Name": "Sardi Khola Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Kaski District",
+    "Capacity": "4.00",
+    "Commissioned": "2017",
+    "Owner": "Mandakini Hydropower Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "135",
+    "Name": "Upper Chhyandi Small HPP",
+    "Province": "Gandaki",
+    "Location": "Bansar, Faleni (Lamjung)",
+    "Capacity": "4.00",
+    "Commissioned": "2021",
+    "Owner": "Chhyandi Hysropower Ltd",
+    "": ""
+  },
+  {
+    "SNo": "136",
+    "Name": "Super Mai Khola Cascade Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Ilam District",
+    "Capacity": "3.8",
+    "Commissioned": "2020",
+    "Owner": "Mai Khola Hydropower Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "137",
+    "Name": "Dwari Khola Small Hydropower Station",
+    "Province": "Karnali",
+    "Location": "Dailekh",
+    "Capacity": "3.75",
+    "Commissioned": "2017",
+    "Owner": "Bhugol Energy Development Company Pvt Ltd",
+    "": ""
+  },
+  {
+    "SNo": "138",
+    "Name": "Charnawati Khola Hydroelectric Project",
+    "Province": "Bagmati",
+    "Location": "Dolakha",
+    "Capacity": "3.52",
+    "Commissioned": "2013",
+    "Owner": "Nepal Hydro Developer Limited",
+    "": "[21]"
+  },
+  {
+    "SNo": "139",
+    "Name": "Seti Khola HPP",
+    "Province": "Gandaki",
+    "Location": "Shivalaya (Parbat)",
+    "Capacity": "3.50",
+    "Commissioned": "2024",
+    "Owner": "Parbat Paiyu Khola Hydropower Company",
+    "": ""
+  },
+  {
+    "SNo": "140",
+    "Name": "Kapadigad Hydropower Station",
+    "Province": "Sudurpashchim",
+    "Location": "Doti District",
+    "Capacity": "3.33",
+    "Commissioned": "2019",
+    "Owner": "Salmanidevi Hydropower Pvt Ltd",
+    "": ""
+  },
+  {
+    "SNo": "141",
+    "Name": "Sabha Khola Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Sankhuwasabha District",
+    "Capacity": "3.30",
+    "Commissioned": "2017",
+    "Owner": "Dibyaswari Hydropower P Ltd",
+    "": ""
+  },
+  {
+    "SNo": "142",
+    "Name": "Chatara Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Sunsari",
+    "Capacity": "3.20",
+    "Commissioned": "1996",
+    "Owner": "NEA",
+    "": ""
+  },
+  {
+    "SNo": "143",
+    "Name": "Gelun Khola HPP",
+    "Province": "Bagmati",
+    "Location": "Baramchi, Hagam, Jalbire (Sindhupalchok)",
+    "Capacity": "3.20",
+    "Commissioned": "2023",
+    "Owner": "Gelun Khola Hydropower Company Pvt Ltd",
+    "": ""
+  },
+  {
+    "SNo": "144",
+    "Name": "Bhairab Kund Khola Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Sindhupalchok District",
+    "Capacity": "3.00",
+    "Commissioned": "2014",
+    "Owner": "Bhairabkund Hydropower Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "145",
+    "Name": "Chaku Khola Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Sindhupalchok District",
+    "Capacity": "3.00",
+    "Commissioned": "2005",
+    "Owner": "Alliance Power Nepal",
+    "": ""
+  },
+  {
+    "SNo": "146",
+    "Name": "Midim Khola Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Lamjung District",
+    "Capacity": "3.00",
+    "Commissioned": "2018",
+    "Owner": "Union Hydropower P. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "147",
+    "Name": "Piluwa Khola Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Sankhuwasabha District",
+    "Capacity": "3.00",
+    "Commissioned": "2003",
+    "Owner": "Arun Valley Hydropower Development Company Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "148",
+    "Name": "Rawa Khola",
+    "Province": "Koshi",
+    "Location": "Sungdel, Diplung (Khotang)",
+    "Capacity": "3.00",
+    "Commissioned": "2020",
+    "Owner": "Rawa Energy Development Pvt Ltd",
+    "": ""
+  },
+  {
+    "SNo": "149",
+    "Name": "Upper Puwa-1 Hydropower Station",
+    "Province": "Koshi",
+    "Location": "Ilam District",
+    "Capacity": "3.00",
+    "Commissioned": "2o15",
+    "Owner": "Joshi Hydropower Co. P. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "150",
+    "Name": "Chake Khola Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Ramechhap District",
+    "Capacity": "2.83",
+    "Commissioned": "2017",
+    "Owner": "Garjang Upatyaka HP Company Limited",
+    "": ""
+  },
+  {
+    "SNo": "151",
+    "Name": "Sunkoshi Small Hydropower Plant",
+    "Province": "Bagmati",
+    "Location": "Sindhupalchowk",
+    "Capacity": "2.60",
+    "Commissioned": "2005",
+    "Owner": "Sanima Hydropower",
+    "": ""
+  },
+  {
+    "SNo": "152",
+    "Name": "Daram Khola-A Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Baglung District",
+    "Capacity": "2.50",
+    "Commissioned": "2016",
+    "Owner": "Sayapatri Hydropower Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "153",
+    "Name": "Upper Syange Khola SHP",
+    "Province": "Gandaki",
+    "Location": "Taghring (Lamjung)",
+    "Capacity": "2.40",
+    "Commissioned": "2022",
+    "Owner": "Upper Syange Hydropower Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "154",
+    "Name": "Jiri Khola Small Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Dolakha District",
+    "Capacity": "2.40",
+    "Commissioned": "2015",
+    "Owner": "Bojini Company (P.) Ltd",
+    "": ""
+  },
+  {
+    "SNo": "155",
+    "Name": "Panauti (Khopasi) Hydropower",
+    "Province": "Bagmati",
+    "Location": "Kavre",
+    "Capacity": "2.40",
+    "Commissioned": "1965",
+    "Owner": "NEA",
+    "": ""
+  },
+  {
+    "SNo": "156",
+    "Name": "Ridi Khola Hydropower Station",
+    "Province": "Lumbini",
+    "Location": "Palpa District",
+    "Capacity": "2.40",
+    "Commissioned": "2009",
+    "Owner": "Ridi Hydropower Development Co P Ltd",
+    "": ""
+  },
+  {
+    "SNo": "157",
+    "Name": "Jhyari Khola Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Sindhupalchok District",
+    "Capacity": "2.00",
+    "Commissioned": "2016",
+    "Owner": "Electrocom and Research Centre",
+    "": ""
+  },
+  {
+    "SNo": "158",
+    "Name": "Chhandi Khola Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Lamjung District",
+    "Capacity": "2.00",
+    "Commissioned": "2016",
+    "Owner": "Chhyandi Hydropower Co. P. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "159",
+    "Name": "Khani Khola Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Lalitpur District",
+    "Capacity": "2.00",
+    "Commissioned": "2016",
+    "Owner": "Khani Khola Hydropower Company Ltd",
+    "": ""
+  },
+  {
+    "SNo": "160",
+    "Name": "Tatopani Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Myagdi District",
+    "Capacity": "2.00",
+    "Commissioned": "1995",
+    "Owner": "Nepal Electricity Authority",
+    "": ""
+  },
+  {
+    "SNo": "161",
+    "Name": "Upper Richet Khola SHP",
+    "Province": "Gandaki",
+    "Location": "Kashigaun, Manbu (Gorkha)",
+    "Capacity": "2.00",
+    "Commissioned": "2024",
+    "Owner": "Upper Richet Hydropower Pvt. Ltd.",
+    "": ""
+  },
+  {
+    "SNo": "162",
+    "Name": "Lower Chaku Khola Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Sindhupalchok District",
+    "Capacity": "1.80",
+    "Commissioned": "2013",
+    "Owner": "Laughing Buddha Power Nepal Pvt. Ltd",
+    "": ""
+  },
+  {
+    "SNo": "163",
+    "Name": "Middle Chaku Khola Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Sindhupalchok District",
+    "Capacity": "1.80",
+    "Commissioned": "2013",
+    "Owner": "Laughing Budha Power Nepal",
+    "": ""
+  },
+  {
+    "SNo": "164",
+    "Name": "Thoppal Khola Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Dhading District",
+    "Capacity": "1.65",
+    "Commissioned": "2007",
+    "Owner": "Thoppal Khola Hydropower Company",
+    "": ""
+  },
+  {
+    "SNo": "165",
+    "Name": "Seti Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Pokhara",
+    "Capacity": "1.50",
+    "Commissioned": "1985",
+    "Owner": "Nepal Electricity Authority",
+    "": ""
+  },
+  {
+    "SNo": "166",
+    "Name": "Theule Khola Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Baglung District",
+    "Capacity": "1.50",
+    "Commissioned": "2018",
+    "Owner": "Barahi Hydropower Pvt Ltd",
+    "": "[17]"
+  },
+  {
+    "SNo": "167",
+    "Name": "Tinau Hydropower Plant",
+    "Province": "Lumbini",
+    "Location": "Rupandehi District",
+    "Capacity": "1.024",
+    "Commissioned": "1981",
+    "Owner": "Nepal Electricity Authority",
+    "": ""
+  },
+  {
+    "SNo": "168",
+    "Name": "Fewa Hydropower Station",
+    "Province": "Gandaki",
+    "Location": "Pokhara",
+    "Capacity": "1.00",
+    "Commissioned": "1969",
+    "Owner": "Nepal Electricity Authority",
+    "": ""
+  },
+  {
+    "SNo": "169",
+    "Name": "Sundarijal Small Hydropower Station",
+    "Province": "Bagmati",
+    "Location": "Kathmandu District",
+    "Capacity": "0.64",
+    "Commissioned": "1934",
+    "Owner": "Nepal Electricity Authority",
+    "": "[22]"
+  }
+]
