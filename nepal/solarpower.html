@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Solar Power Stations in Nepal</title>
+<meta name="description" content="Explore solar power stations in Nepal with their locations, installed capacity, commissioning year and owners.">
+
+<link rel="canonical" href="https://shyamkumarkc20.com.np/nepal/solarpower">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+
+
+
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.intro {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+th, td {
+    padding: 13px 14px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+th {
+    background: #176b45;
+    color: white;
+    white-space: nowrap;
+}
+
+tbody tr:hover {
+    background: #f1f8f4;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.capacity {
+    font-weight: bold;
+    color: #176b45;
+    white-space: nowrap;
+}
+
+
+
+.info {
+    margin: 15px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.error {
+    color: #c0392b;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 12px;
+        margin: 15px auto;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="header"></div>
+<main>
+<main class="container">
+
+    <h1>Solar Power Stations in Nepal</h1>
+
+    <p class="info" id="recordCount">Loading solar power data...</p>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>S.N.</th>
+                    <th>Solar Power Station</th>
+                    <th>Location</th>
+                    <th>Capacity (MW)</th>
+                    <th>Commissioned</th>
+                    <th>Owner</th>
+                </tr>
+            </thead>
+
+            <tbody id="solarTable">
+                <tr>
+                    <td colspan="6">Loading data...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</main>
+
+<div id="footer"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+$('#header').load('/assets/header.html');
+$('#footer').load('/assets/footer.html');
+
+let solarData = [];
+
+const table = document.getElementById('solarTable');
+const searchInput = document.getElementById('searchInput');
+const recordCount = document.getElementById('recordCount');
+
+// Load external JSON
+fetch('https://shyamkumarkc20.com.np/js/solarpower.json')
+    .then(response => {
+        if (!response.ok) {
+            throw new Error('Unable to load solar power data.');
+        }
+        return response.json();
+    })
+    .then(data => {
+        solarData = data;
+        displayTable(solarData);
+    })
+    .catch(error => {
+        table.innerHTML = `
+            <tr>
+                <td colspan="6" class="error">
+                    Failed to load solar power data.
+                </td>
+            </tr>`;
+        recordCount.textContent = error.message;
+    });
+
+// Display table
+function displayTable(data) {
+
+    table.innerHTML = '';
+
+    if (data.length === 0) {
+        table.innerHTML = `
+            <tr>
+                <td colspan="6">No matching solar projects found.</td>
+            </tr>`;
+        recordCount.textContent = '0 projects found';
+        return;
+    }
+
+    data.forEach((item, index) => {
+
+        const row = document.createElement('tr');
+
+        const values = [
+            index + 1,
+            item.Station,
+            item.Location,
+            item.Capacity,
+            item.Commissioned,
+            item.Owner
+        ];
+
+        values.forEach((value, cellIndex) => {
+            const cell = document.createElement('td');
+            cell.textContent = value ?? '';
+
+            if (cellIndex === 3) {
+                cell.className = 'capacity';
+            }
+
+            row.appendChild(cell);
+        });
+
+        table.appendChild(row);
+    });
+
+    recordCount.textContent =
+        `Showing ${data.length} solar power projects`;
+}
+
+// Search table
+searchInput.addEventListener('input', function () {
+
+    const keyword = this.value.toLowerCase().trim();
+
+    const filteredData = solarData.filter(item =>
+        Object.values(item).some(value =>
+            String(value).toLowerCase().includes(keyword)
+        )
+    );
+
+    displayTable(filteredData);
+});
+</script>
+</main>
+</body>
+</html>
