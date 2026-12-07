@@ -1,0 +1,146 @@
+[
+  {
+    "SNo": "1",
+    "Station": "Nuwakot Solar Power Station",
+    "Location": "Bidur, Nuwakot",
+    "Capacity": "25.000",
+    "Commissioned": "2020",
+    "Owner": "Nepal Electricity Authority"
+  },
+  {
+    "SNo": "2",
+    "Station": "Mithila Solar PV Station",
+    "Location": "Begadawar (Dhanusha)",
+    "Capacity": "10.000",
+    "Commissioned": "2021",
+    "Owner": "Eco Power Development Pvt. Ltd"
+  },
+  {
+    "SNo": "3",
+    "Station": "Mithila 2 Solar PV Station",
+    "Location": "Dhanusha District",
+    "Capacity": "10.000",
+    "Commissioned": "2022",
+    "Owner": "Eco Global Power Development Pvt. Ltd"
+  },
+  {
+    "SNo": "4",
+    "Station": "Solar PV Project Banke, block-2",
+    "Location": "Raniyapur (Banke)",
+    "Capacity": "10.000",
+    "Commissioned": "2023",
+    "Owner": "Pure Energy Ltd"
+  },
+  {
+    "SNo": "5",
+    "Station": "Solar PV Project, Raniyapur, Block 1",
+    "Location": "Raniyapur (Banke)",
+    "Capacity": "10.000",
+    "Commissioned": "2024",
+    "Owner": "Pure Energy Ltd"
+  },
+  {
+    "SNo": "6",
+    "Station": "Shivasatachhi Jhapa Solar Project",
+    "Location": "Panchganchi (Jhapa)",
+    "Capacity": "10.000",
+    "Commissioned": "2024",
+    "Owner": "Jhapa Energy Limited"
+  },
+  {
+    "SNo": "7",
+    "Station": "Butwal Solar PV Project",
+    "Location": "Rupandehi",
+    "Capacity": "8.500",
+    "Commissioned": "2020",
+    "Owner": "Ridi Power Company Ltd."
+  },
+  {
+    "SNo": "8",
+    "Station": "Utility Scale Solar PV, Grid Connected Solar Project, Morang",
+    "Location": "Banigama (Morang)",
+    "Capacity": "6.800",
+    "Commissioned": "2023",
+    "Owner": "G I Solar Pvt. Ltd,"
+  },
+  {
+    "SNo": "9",
+    "Station": "Bel Chautara Solar Farm Project",
+    "Location": "Khairenitar (Tanahu)",
+    "Capacity": "5.000",
+    "Commissioned": "2021",
+    "Owner": "Solar Farm Pvt. Ltd."
+  },
+  {
+    "SNo": "10",
+    "Station": "Solar PV Pratappur, Grid Connected Solar PV (VGF), Nawalpara",
+    "Location": "Pratappur (Nawalparasi)",
+    "Capacity": "5.000",
+    "Commissioned": "2022",
+    "Owner": "National Solar Power Company PVt. Ltd."
+  },
+  {
+    "SNo": "11",
+    "Station": "Som Radha Krishna Solar Farm Project (VGF)",
+    "Location": "Rupakot (Kaski)",
+    "Capacity": "4.400",
+    "Commissioned": "2022",
+    "Owner": "Nepal Solar Farm Ltd."
+  },
+  {
+    "SNo": "12",
+    "Station": "Chandranigahpur Solar Project",
+    "Location": "Rautahat District",
+    "Capacity": "4.000",
+    "Commissioned": "2021",
+    "Owner": "Api Power Company Pvt. Ltd"
+  },
+  {
+    "SNo": "13",
+    "Station": "Grid-Connected Solar Power Project, Dhalkebar, 33 kV S/S",
+    "Location": "Dhalkebar (Dhanusha)",
+    "Capacity": "3.000",
+    "Commissioned": "2022",
+    "Owner": "Sagarmatha Energy &amp; Construction Pvt. Ltd."
+  },
+  {
+    "SNo": "14",
+    "Station": "Grid Connected Solar PV Project, Ramgram, Nawalparasi",
+    "Location": "Nawalparasi District",
+    "Capacity": "2.000",
+    "Commissioned": "2023",
+    "Owner": "Saurya Bidhyut Power Pvt. Ltd"
+  },
+  {
+    "SNo": "15",
+    "Station": "Bishnu Priya Solar Farm Project",
+    "Location": "Ramnagar (Nawalparasi)",
+    "Capacity": "1.000",
+    "Commissioned": "2018",
+    "Owner": "Surya Power Company P. Ltd."
+  },
+  {
+    "SNo": "16",
+    "Station": "Solar Power Project, Dhalkebar 11 kV S/S",
+    "Location": "Dhalkebar (Dhanusha)",
+    "Capacity": "1.000",
+    "Commissioned": "2022",
+    "Owner": "Api Power Company Ltd."
+  },
+  {
+    "SNo": "17",
+    "Station": "Solar Power Project, Simara, 11 kV S/S",
+    "Location": "Simara",
+    "Capacity": "1.000",
+    "Commissioned": "2022",
+    "Owner": "Api Power Company Ltd."
+  },
+  {
+    "SNo": "18",
+    "Station": "Solar Energy",
+    "Location": "Bungamati (Lalitpur)",
+    "Capacity": "0.680",
+    "Commissioned": "2011",
+    "Owner": "Katthmandu Upatyaka Khanepani Byawasthapan Board"
+  }
+]
