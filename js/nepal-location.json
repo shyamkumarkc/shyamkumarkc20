@@ -1,26 +1,57 @@
-{
-  "provinces":[
-    {
-      "name": "Bagmati",
-      "districts":[
-        {
-          "name": "Kathmandu",
-          "municipalities":["Kathmandu", "Kirtipur", "Budhanilkantha", "Chandragiri", "Dakshinkali", "Gokarneshwar", "Kageshwari Manohara", "Nagarjun", "Shankharapur", "Tarakeshwar", "Tokha"]
-        },
-        {
-          "name": "Bhaktapur",
-          "municipalities":["Bhaktapur", "Madhyapur Thimi", "ChanguNarayan", "Suryabinayak" ]
-        }
-      ]
-    },
-    {
-      "name":"Gandaki",
-      "districts":[
-        {
-          "name":"Pokhara",
-          "municipalities":["Pokhara","Lekhnath"]
-        }
-      ]
-    }
-  ]
-}
+
+
+[
+  {
+    "name_en": "Bagmati Province",
+    "name_ne": "बागमती प्रदेश",
+    "districts": [
+      {
+        "name_en": "Sindhupalchok",
+        "name_ne": "सिन्धुपाल्चोक",
+        "local_levels": [
+          {
+            "name_en": "Chautara Sangachokgadhi Municipality",
+            "name_ne": "चौतारा साँगाचोकगढी नगरपालिका",
+            "type_en": "Municipality",
+            "type_ne": "नगरपालिका",
+            "ward_count": 14
+          },
+          {
+            "name_en": "Melamchi Municipality",
+            "name_ne": "मेलम्ची नगरपालिका",
+            "type_en": "Municipality",
+            "type_ne": "नगरपालिका",
+            "ward_count": 13
+          },
+          {
+            "name_en": "Indrawati Rural Municipality",
+            "name_ne": "इन्द्रावती गाउँपालिका",
+            "type_en": "Rural Municipality",
+            "type_ne": "गाउँपालिका",
+            "ward_count": 12
+          }
+        ]
+      },
+      {
+        "name_en": "Kathmandu",
+        "name_ne": "काठमाडौँ",
+        "local_levels": [
+          {
+            "name_en": "Kathmandu Metropolitan City",
+            "name_ne": "काठमाडौँ महानगरपालिका",
+            "type_en": "Metropolitan City",
+            "type_ne": "महानगरपालिका",
+            "ward_count": 32
+          },
+          {
+            "name_en": "Kirtipur Municipality",
+            "name_ne": "कीर्तिपुर नगरपालिका",
+            "type_en": "Municipality",
+            "type_ne": "नगरपालिका",
+            "ward_count": 10
+          }
+        ]
+      }
+    ]
+  }
+]
