@@ -4,32 +4,41 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Nepal Province, District and Local Level</title>
+<title>Nepal Local Levels and Banks</title>
+<meta name="description" content="Find local levels and banks in Nepal by selecting province, district and municipality.">
 
 <style>
 * {
   box-sizing: border-box;
 }
 
+body {
+  margin: 0;
+  padding: 20px;
+  background: #f5f7fa;
+  font-family: Arial, sans-serif;
+  color: #252525;
+}
+
 .location-container {
-  max-width: 750px;
-  margin: 30px auto;
-  padding: 24px;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 25px;
   background: #fff;
   border: 1px solid #e5e7eb;
   border-radius: 12px;
-  font-family: Arial, sans-serif;
-  color: #222;
 }
 
 .location-container h2 {
-  margin-top: 0;
-  font-size: 23px;
+  margin: 0 0 8px;
+  font-size: 25px;
 }
 
-.location-container p {
+.subtitle {
   color: #666;
+  font-size: 14px;
   line-height: 1.6;
+  margin-bottom: 25px;
 }
 
 .dropdown-group {
@@ -38,24 +47,23 @@
 
 .dropdown-group label {
   display: block;
-  margin-bottom: 7px;
-  font-weight: 600;
   font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
 }
 
 .dropdown-group select {
   width: 100%;
-  padding: 12px;
-  border: 1px solid #ccc;
+  padding: 13px;
+  border: 1px solid #d1d5db;
   border-radius: 7px;
-  background: white;
   font-size: 15px;
+  background: #fff;
   outline: none;
 }
 
 .dropdown-group select:focus {
   border-color: #1769aa;
-  box-shadow: 0 0 0 2px #1769aa22;
 }
 
 .dropdown-group select:disabled {
@@ -66,21 +74,31 @@
 #locationResult {
   display: none;
   margin-top: 25px;
-  padding: 20px;
-  background: #f0f7ff;
-  border-left: 4px solid #1769aa;
-  border-radius: 7px;
 }
 
-#locationResult h3 {
-  margin-top: 0;
+.result-heading {
+  padding-bottom: 12px;
+  border-bottom: 2px solid #1769aa;
   color: #1769aa;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.result-card {
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 20px;
 }
 
 .result-row {
-  padding: 9px 0;
-  border-bottom: 1px solid #dce8f3;
-  line-height: 1.5;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 11px 0;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
 }
 
 .result-row:last-child {
@@ -91,14 +109,77 @@
   font-weight: 600;
 }
 
+.result-value {
+  text-align: right;
+}
+
+.bank-heading {
+  font-size: 18px;
+  margin: 22px 0 12px;
+}
+
+.bank-count {
+  color: #1769aa;
+  font-size: 13px;
+  font-weight: normal;
+}
+
+.bank-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.bank-list li {
+  background: #f0f7ff;
+  border: 1px solid #d9eafa;
+  border-radius: 7px;
+  padding: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.no-banks {
+  padding: 15px;
+  background: #fff8e8;
+  border-radius: 7px;
+  color: #87620b;
+  font-size: 14px;
+}
+
+#loadingMessage,
+#errorMessage {
+  font-size: 14px;
+  margin-top: 12px;
+}
+
 #loadingMessage {
   color: #1769aa;
-  font-size: 14px;
 }
 
 #errorMessage {
   color: #c62828;
-  font-size: 14px;
+}
+
+@media(max-width: 550px) {
+  body {
+    padding: 10px;
+  }
+
+  .location-container {
+    padding: 18px;
+  }
+
+  .bank-list {
+    grid-template-columns: 1fr;
+  }
+
+  .result-row {
+    font-size: 13px;
+  }
 }
 </style>
 </head>
@@ -107,25 +188,32 @@
 
 <div class="location-container">
 
-  <h2>Nepal Administrative Divisions</h2>
-  <p>Select a province, district and local level to view its details.</p>
+  <h2>Nepal Banks by Location</h2>
 
+  <p class="subtitle">
+    Select a province, district and local level to find
+    banks operating in that location.
+  </p>
+
+  <!-- Province -->
   <div class="dropdown-group">
-    <label for="province">Select Province</label>
+    <label for="province">Province</label>
     <select id="province">
       <option value="">Loading provinces...</option>
     </select>
   </div>
 
+  <!-- District -->
   <div class="dropdown-group">
-    <label for="district">Select District</label>
+    <label for="district">District</label>
     <select id="district" disabled>
       <option value="">Select province first</option>
     </select>
   </div>
 
+  <!-- Local Level -->
   <div class="dropdown-group">
-    <label for="localLevel">Select Local Level</label>
+    <label for="localLevel">Local Level</label>
     <select id="localLevel" disabled>
       <option value="">Select district first</option>
     </select>
@@ -134,38 +222,53 @@
   <p id="loadingMessage"></p>
   <p id="errorMessage"></p>
 
+  <!-- Results -->
   <div id="locationResult">
-    <h3>Selected Location</h3>
 
-    <div class="result-row">
-      <span class="result-label">Province:</span>
-      <span id="resultProvince"></span>
+    <h3 class="result-heading">Location Information</h3>
+
+    <div class="result-card">
+
+      <div class="result-row">
+        <span class="result-label">Province</span>
+        <span class="result-value" id="resultProvince"></span>
+      </div>
+
+      <div class="result-row">
+        <span class="result-label">District</span>
+        <span class="result-value" id="resultDistrict"></span>
+      </div>
+
+      <div class="result-row">
+        <span class="result-label">Local Level</span>
+        <span class="result-value" id="resultLocal"></span>
+      </div>
+
+      <div class="result-row">
+        <span class="result-label">Type</span>
+        <span class="result-value" id="resultType"></span>
+      </div>
+
+      <div class="result-row">
+        <span class="result-label">Total Wards</span>
+        <span class="result-value" id="resultWards"></span>
+      </div>
+
     </div>
 
-    <div class="result-row">
-      <span class="result-label">District:</span>
-      <span id="resultDistrict"></span>
-    </div>
+    <h3 class="bank-heading">
+      Banks in this Local Level
+      <span class="bank-count" id="bankCount"></span>
+    </h3>
 
-    <div class="result-row">
-      <span class="result-label">Local Level:</span>
-      <span id="resultLocal"></span>
-    </div>
+    <div id="resultBanks"></div>
 
-    <div class="result-row">
-      <span class="result-label">Type:</span>
-      <span id="resultType"></span>
-    </div>
-
-    <div class="result-row">
-      <span class="result-label">Ward Count:</span>
-      <span id="resultWards"></span>
-    </div>
   </div>
 
 </div>
 
 <script>
+
 let locationData = [];
 
 const provinceSelect = document.getElementById("province");
@@ -177,7 +280,13 @@ const loading = document.getElementById("loadingMessage");
 const error = document.getElementById("errorMessage");
 
 function resetDropdown(select, message) {
-  select.innerHTML = `<option value="">${message}</option>`;
+  select.innerHTML = "";
+
+  const option = document.createElement("option");
+  option.value = "";
+  option.textContent = message;
+
+  select.appendChild(option);
   select.disabled = true;
 }
 
@@ -190,40 +299,49 @@ function addOption(select, value, label) {
 
 // Load external JSON
 async function loadLocations() {
+
   try {
+
     loading.textContent = "Loading location data...";
 
     const response = await fetch("/js/nepal-location.json");
 
     if (!response.ok) {
-      throw new Error("Unable to load location JSON file.");
+      throw new Error("Unable to load location JSON.");
     }
 
     locationData = await response.json();
 
     provinceSelect.innerHTML =
-      '<option value="">Choose Province</option>';
+      '<option value="">Select Province</option>';
 
     locationData.forEach((province, index) => {
+
       addOption(
         provinceSelect,
         index,
         province.name_en + " (" + province.name_ne + ")"
       );
+
     });
 
     loading.textContent = "";
 
   } catch (err) {
+
     loading.textContent = "";
     error.textContent = err.message;
+
   }
+
 }
 
 // Province selection
 provinceSelect.addEventListener("change", function() {
-  resetDropdown(districtSelect, "Choose District");
-  resetDropdown(localSelect, "Select district first");
+
+  resetDropdown(districtSelect, "Select District");
+  resetDropdown(localSelect, "Select Local Level");
+
   result.style.display = "none";
 
   if (this.value === "") return;
@@ -231,47 +349,60 @@ provinceSelect.addEventListener("change", function() {
   const province = locationData[this.value];
 
   province.districts.forEach((district, index) => {
+
     addOption(
       districtSelect,
       index,
       district.name_en + " (" + district.name_ne + ")"
     );
+
   });
 
   districtSelect.disabled = false;
+
 });
 
 // District selection
 districtSelect.addEventListener("change", function() {
-  resetDropdown(localSelect, "Choose Local Level");
+
+  resetDropdown(localSelect, "Select Local Level");
+
   result.style.display = "none";
 
   if (this.value === "") return;
 
   const province = locationData[provinceSelect.value];
+
   const district = province.districts[this.value];
 
   district.local_levels.forEach((local, index) => {
+
     addOption(
       localSelect,
       index,
       local.name_en + " (" + local.name_ne + ")"
     );
+
   });
 
   localSelect.disabled = false;
+
 });
 
 // Local level selection
 localSelect.addEventListener("change", function() {
+
   result.style.display = "none";
 
   if (this.value === "") return;
 
   const province = locationData[provinceSelect.value];
+
   const district = province.districts[districtSelect.value];
+
   const local = district.local_levels[this.value];
 
+  // Location information
   document.getElementById("resultProvince").textContent =
     province.name_en + " (" + province.name_ne + ")";
 
@@ -282,15 +413,61 @@ localSelect.addEventListener("change", function() {
     local.name_en + " (" + local.name_ne + ")";
 
   document.getElementById("resultType").textContent =
-    local.type_en + " (" + local.type_ne + ")";
+    (local.type_en || "Not available") +
+    (local.type_ne ? " (" + local.type_ne + ")" : "");
 
   document.getElementById("resultWards").textContent =
     local.ward_count ?? "Not available";
 
+  // Bank information
+  const bankContainer = document.getElementById("resultBanks");
+
+  const banks = Array.isArray(local.banks) ? local.banks : [];
+
+  document.getElementById("bankCount").textContent =
+    "(" + banks.length + ")";
+
+  bankContainer.innerHTML = "";
+
+  if (banks.length > 0) {
+
+    const bankList = document.createElement("ul");
+
+    bankList.className = "bank-list";
+
+    banks.forEach(bank => {
+
+      const li = document.createElement("li");
+
+      // Supports both simple bank names and bank objects
+      li.textContent = typeof bank === "string"
+        ? bank
+        : bank.name_en || bank.name || "Unnamed bank";
+
+      bankList.appendChild(li);
+
+    });
+
+    bankContainer.appendChild(bankList);
+
+  } else {
+
+    const message = document.createElement("div");
+
+    message.className = "no-banks";
+
+    message.textContent = "No bank information available for this local level.";
+
+    bankContainer.appendChild(message);
+
+  }
+
   result.style.display = "block";
+
 });
 
 loadLocations();
+
 </script>
 
 </body>
