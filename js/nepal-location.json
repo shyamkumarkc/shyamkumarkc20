@@ -15,7 +15,17 @@
             "type_en": "Municipality",
             "type_ne": "नगरपालिका",
             "ward_count": 14,
-            "banks": ["Global IME Bank Limited "]
+            "banks": [
+              "Agricultural Development Bank Limited",
+              "Global IME Bank Limited",
+              "Laxmi Sunrise Bank Limited",
+              "Nepal Bank Limited",
+              "Nepal Investment Mega Bank Limited",
+              "Rastriya Banijya Bank Limited",
+              "Sindhu Bikas Bank Limited"
+              
+              
+            ]
           },
           {
             "name_en": "Melamchi Municipality",
