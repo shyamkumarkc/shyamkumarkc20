@@ -15,7 +15,7 @@
             "type_en": "Municipality",
             "type_ne": "नगरपालिका",
             "ward_count": 14,
-            "banks": "Global IME Bank Limited "
+            "banks": ["Global IME Bank Limited "]
           },
           {
             "name_en": "Melamchi Municipality",
