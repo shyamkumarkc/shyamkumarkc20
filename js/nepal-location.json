@@ -48,7 +48,7 @@
             "type_ne": "गाउँपालिका",
             "ward_count": 12,
             "banks": [
-              "NIC Asia Bank Limited"
+              "Nepal Investment Mega Bank Limited",
             ]
           },
           {
@@ -57,7 +57,9 @@
             "type_en": "Rural Municipality",
             "type_ne": "गाउँपालिका",
             "ward_count": 8,
-            "banks": []
+            "banks": [
+              "NIC Asia Bank Limited"
+            ]
           }
         ]
       },
