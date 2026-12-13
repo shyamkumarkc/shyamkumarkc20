@@ -18,6 +18,7 @@
             "banks": [
               "Agricultural Development Bank Limited",
               "Global IME Bank Limited",
+              "Kumari Bank Limited",
               "Laxmi Sunrise Bank Limited",
               "Nepal Bank Limited",
               "Nepal Investment Mega Bank Limited",
@@ -32,7 +33,18 @@
             "name_ne": "मेलम्ची नगरपालिका",
             "type_en": "Municipality",
             "type_ne": "नगरपालिका",
-            "ward_count": 13
+            "ward_count": 13,
+            ,
+            "banks": [
+              "Agricultural Development Bank Limited",
+              "Kumari Bank Limited",
+              "Laxmi Sunrise Bank Limited",
+              "Nepal Bank Limited",
+              "Nepal Investment Mega Bank Limited",
+              "Rastriya Banijya Bank Limited",
+              "Sindhu Bikas Bank Limited"
+                     
+            ]
           },
           {
             "name_en": "Indrawati Rural Municipality",
