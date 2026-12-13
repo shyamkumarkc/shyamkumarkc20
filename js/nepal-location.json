@@ -87,5 +87,41 @@
         ]
       }
     ]
+  },
+  {
+        "name_en": "Bhaktapur",
+        "name_ne": "काठमाडौँ",
+        "local_levels": [
+          {
+            "name_en": "Bhaktapur Municipality",
+            "name_ne": " नगरपालिका",
+            "type_en": "Municipality",
+            "type_ne": "नगरपालिका",
+            "ward_count": 
+          },
+          {
+            "name_en": "Changu Narayan Municipality",
+            "name_ne": " नगरपालिका",
+            "type_en": "Municipality",
+            "type_ne": "नगरपालिका",
+            "ward_count": 9
+          },
+          {
+            "name_en": "SuryabinayaK Municipality",
+            "name_ne": " नगरपालिका",
+            "type_en": "Municipality",
+            "type_ne": "नगरपालिका",
+            "ward_count": 11
+          },
+          {
+            "name_en": "Madhyapur Thimi Municipality",
+            "name_ne": " नगरपालिका",
+            "type_en": "Municipality",
+            "type_ne": "नगरपालिका",
+            "ward_count": 
+          }
+        ]
+      }
+    ]
   }
 ]
