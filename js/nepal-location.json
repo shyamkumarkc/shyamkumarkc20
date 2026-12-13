@@ -15,14 +15,54 @@
             "type_ne": "नगरपालिका",
             "ward_count": 14,
             "banks": [
-              "Agricultural Development Bank Limited",
-              "Global IME Bank Limited",
-              "Kumari Bank Limited",
-              "Laxmi Sunrise Bank Limited",
-              "Nepal Bank Limited",
-              "Nepal Investment Mega Bank Limited",
-              "Rastriya Banijya Bank Limited",
-              "Sindhu Bikas Bank Limited"
+              {
+                "bank_name": "Agricultural Development Bank Limited",
+                "branch_name": "Chautara Branch",
+                "address": "Chautara Bazar, Sindhupalchok",
+                "phone": "011-620137"
+              },
+              {
+                "bank_name": "Global IME Bank Limited",
+                "branch_name": "Chautara Branch",
+                "address": "Chautara Sangachokgadhi Municipality-5, Sindhupalchok",
+                "phone": "011-620406"
+              },
+              {
+                "bank_name": "Kumari Bank Limited",
+                "branch_name": "",
+                "address": "",
+                "phone": ""
+              },
+              {
+                "bank_name": "Laxmi Sunrise Bank Limited",
+                "branch_name": "Chautara Branch",
+                "address": "Chautara Sangachokgadhi Municipality-5, Naya Bazar, Shahid Chowk, Sindhupalchok",
+                "phone": "011-620404"
+              },
+              {
+                "bank_name": "Nepal Bank Limited",
+                "branch_name": "Chautara Branch",
+                "address": "Chautara, Sindhupalchok",
+                "phone": "011-620105"
+              },
+              {
+                "bank_name": "Nepal Investment Mega Bank Limited",
+                "branch_name": "Chautara Branch",
+                "address": "Chautara Sangachokgadhi Municipality-5, Sindhupalchok",
+                "phone": "011-620412"
+              },
+              {
+                "bank_name": "Rastriya Banijya Bank Limited",
+                "branch_name": "Chautara Branch",
+                "address": "Chautara-Dolalghat Highway, Chautara",
+                "phone": "011-620080"
+              },
+              {
+                "bank_name": "Sindhu Bikas Bank Limited",
+                "branch_name": "Chautara Branch",
+                "address": "Chautara Sangachokgadhi Municipality-5, Chautara Bazar",
+                "phone": "011-620429"
+              }
             ]
           },
           {
@@ -32,13 +72,48 @@
             "type_ne": "नगरपालिका",
             "ward_count": 13,
             "banks": [
-              "Agricultural Development Bank Limited",
-              "Kumari Bank Limited",
-              "Laxmi Sunrise Bank Limited",
-              "Nepal Bank Limited",
-              "Nepal Investment Mega Bank Limited",
-              "Rastriya Banijya Bank Limited",
-              "Sindhu Bikas Bank Limited"
+              {
+                "bank_name": "Agricultural Development Bank Limited",
+                "branch_name": "Melamchi Branch",
+                "address": "Melamchi Bazar, Melamchi, Sindhupalchok",
+                "phone": "011-401066"
+              },
+              {
+                "bank_name": "Kumari Bank Limited",
+                "branch_name": "",
+                "address": "",
+                "phone": ""
+              },
+              {
+                "bank_name": "Laxmi Sunrise Bank Limited",
+                "branch_name": "Melamchi Branch",
+                "address": "Melamchi Municipality-11, Melamchi, Sindhupalchok",
+                "phone": "011-401085"
+              },
+              {
+                "bank_name": "Nepal Bank Limited",
+                "branch_name": "Melamchi Branch",
+                "address": "Melamchi Bazar, Sindhupalchok",
+                "phone": "011-401017"
+              },
+              {
+                "bank_name": "Nepal Investment Mega Bank Limited",
+                "branch_name": "",
+                "address": "",
+                "phone": ""
+              },
+              {
+                "bank_name": "Rastriya Banijya Bank Limited",
+                "branch_name": "",
+                "address": "",
+                "phone": ""
+              },
+              {
+                "bank_name": "Sindhu Bikas Bank Limited",
+                "branch_name": "Melamchi Branch",
+                "address": "Melamchi Municipality-11, Melamchi Bazar, Sindhupalchok",
+                "phone": "011-401007, 011-401069"
+              }
             ]
           },
           {
@@ -48,7 +123,12 @@
             "type_ne": "गाउँपालिका",
             "ward_count": 12,
             "banks": [
-              "Nepal Investment Mega Bank Limited",
+              {
+                "bank_name": "NIC Asia Bank Limited",
+                "branch_name": "",
+                "address": "",
+                "phone": ""
+              }
             ]
           },
           {
@@ -58,7 +138,18 @@
             "type_ne": "गाउँपालिका",
             "ward_count": 8,
             "banks": [
-              "NIC Asia Bank Limited"
+              {
+                "bank_name": "Sindhu Bikas Bank Limited",
+                "branch_name": "Khadichaur Branch",
+                "address": "Balephi-7, Khadichaur Bazar, Sindhupalchok",
+                "phone": "011-482148, 011-482149"
+              },
+              {
+                "bank_name": "Sindhu Bikas Bank Limited",
+                "branch_name": "Jalbire Branch",
+                "address": "Balephi-1, Jalbire Bazar, Sindhupalchok",
+                "phone": "011-403006"
+              }
             ]
           }
         ]
