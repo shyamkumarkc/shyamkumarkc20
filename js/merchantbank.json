@@ -1,21 +1,7 @@
 [
+
 {
 "SNo": "1",
-"Name": "Kamana Sewa Capital",
-"HO": "Pulchowk, Lalitpur",
-"phone": "015421787",
-"phone1": "",
-"email": "info@aakashcapital.com.np",
-"Website": "www.aakashcapital.com.np/",
-"IMG": "https://shyamkumarkc20.com.np/logo/19000.png",
-"ODAD":"",
-"ODBS": "2074/09/26 BS",
-"license": "41",
-"Services": "Portfolio Management",
-"Capital": ""
-},
-{
-"SNo": "2",
 "Name": "Arks Capital Advisors Limited",
 "HO": "Thapathali, Kathmandu",
 "phone": "015911676",
@@ -30,7 +16,7 @@
 "Capital": ""
 },
 {
-"SNo": "3",
+"SNo": "2",
 "Name": "Asian Capital Limited",
 "HO": "NewPlaza, Kathmandu",
 "phone": "014418664",
@@ -45,7 +31,7 @@
 "Capital": ""
 },
 {
-"SNo": "4",
+"SNo": "3",
 "Name": "Citizen Investment Trust",
 "HO": "New Baneshwor, Kathmandu",
 "phone": "014785319",
@@ -60,7 +46,7 @@
 "Capital": ""
 },
 {
-"SNo": "5",
+"SNo": "4",
 "Name": "Citizens Capital Limited",
 "HO": "Dillibazar, Kathmandu",
 "phone": "014417723",
@@ -75,7 +61,7 @@
 "Capital": ""
 },
 {
-"SNo": "6",
+"SNo": "5",
 "Name": "Elite Merchant Capital Limited",
 "HO": "Lazimpat, Kathmandu",
 "phone": "014425190",
@@ -90,7 +76,7 @@
 "Capital": ""
 },
 {
-"SNo": "7",
+"SNo": "6",
 "Name": "Garima Capital Limited",
 "HO": "Kamalpokhari, Kathmandu",
 "phone": "014429149",
@@ -105,7 +91,7 @@
 "Capital": ""
 },
 {
-"SNo": "8",
+"SNo": "7",
 "Name": "Global IME Capital Limited",
 "HO": "Naxal, Kathmandu",
 "phone": "015970138",
@@ -120,7 +106,7 @@
 "Capital": ""
 },
 {
-"SNo": "9",
+"SNo": "8",
 "Name": "Himalaya Securities Banker Limited",
 "HO": "New Baneshwor, Kathmandu",
 "phone": "015920357",
@@ -135,7 +121,7 @@
 "ODBS":""
 },
 {
-"SNo": "10",
+"SNo": "9",
 "Name": "Himalayan Capital Limited",
 "HO": "Thamel, Kathmandu",
 "phone": "015970675",
@@ -150,7 +136,7 @@
 "Capital": ""
 },
 {
-"SNo": "11",
+"SNo": "10",
 "Name": "Himalayan Investment Banker",
 "HO": "New Baneshwor, Kathmandu",
 "phone": "015920341",
@@ -165,7 +151,7 @@
 "Capital": ""
 },
 {
-"SNo": "12",
+"SNo": "11",
 "Name": "Jyoti Capital Limited",
 "HO": "Kamalpokhari, Kathmandu",
 "phone": "015916548",
@@ -177,6 +163,21 @@
 "ODBS":"",
 "license": "",
 "Services":"Underwriting, Portfolio Management, Corporate Advisory",
+"Capital": ""
+},
+  {
+"SNo": "12",
+"Name": "Kamana Sewa Capital",
+"HO": "Pulchowk, Lalitpur",
+"phone": "015421787",
+"phone1": "",
+"email": "info@aakashcapital.com.np",
+"Website": "www.aakashcapital.com.np/",
+"IMG": "https://shyamkumarkc20.com.np/logo/19000.png",
+"ODAD":"",
+"ODBS": "2074/09/26 BS",
+"license": "41",
+"Services": "Portfolio Management",
 "Capital": ""
 },
 {
