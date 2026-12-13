@@ -39,7 +39,18 @@
             "name_ne": "इन्द्रावती गाउँपालिका",
             "type_en": "Rural Municipality",
             "type_ne": "गाउँपालिका",
-            "ward_count": 12
+            "ward_count": 12,
+             "banks": [
+              "NIC Asia Bank Limited",
+              
+            ]
+          },
+          {
+            "name_en": "Balephi Rural Municipality",
+            "name_ne": "बलेफी गाउँपालिका",
+            "type_en": "Rural Municipality",
+            "type_ne": "गाउँपालिका",
+            "ward_count": 
           }
         ]
       },
