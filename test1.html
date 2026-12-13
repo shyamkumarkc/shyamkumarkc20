@@ -1,13 +1,18 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Nepal Local Levels and Banks</title>
-<meta name="description" content="Find local levels and banks in Nepal by selecting province, district and municipality.">
+<title>Nepal Banks by Location | Branch Address and Phone</title>
+
+<meta name="description"
+content="Find banks in Nepal by province, district and municipality. View bank branch names, addresses and contact numbers.">
 
 <style>
+
 * {
   box-sizing: border-box;
 }
@@ -21,7 +26,7 @@ body {
 }
 
 .location-container {
-  max-width: 800px;
+  max-width: 850px;
   margin: 20px auto;
   padding: 25px;
   background: #fff;
@@ -130,16 +135,58 @@ body {
   margin: 0;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 9px;
+  gap: 12px;
 }
 
 .bank-list li {
-  background: #f0f7ff;
-  border: 1px solid #d9eafa;
-  border-radius: 7px;
-  padding: 12px;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 15px;
   font-size: 14px;
-  line-height: 1.5;
+  line-height: 1.6;
+  min-width: 0;
+}
+
+.bank-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1769aa;
+  margin-bottom: 6px;
+  overflow-wrap: anywhere;
+}
+
+.branch-name {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.bank-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 7px;
+  color: #555;
+  overflow-wrap: anywhere;
+}
+
+.detail-icon {
+  flex-shrink: 0;
+}
+
+.bank-detail a {
+  color: #1769aa;
+  text-decoration: none;
+}
+
+.bank-detail a:hover {
+  text-decoration: underline;
+}
+
+.missing-detail {
+  color: #999;
+  font-style: italic;
 }
 
 .no-banks {
@@ -154,6 +201,7 @@ body {
 #errorMessage {
   font-size: 14px;
   margin-top: 12px;
+  line-height: 1.5;
 }
 
 #loadingMessage {
@@ -165,6 +213,7 @@ body {
 }
 
 @media(max-width: 550px) {
+
   body {
     padding: 10px;
   }
@@ -180,7 +229,9 @@ body {
   .result-row {
     font-size: 13px;
   }
+
 }
+
 </style>
 </head>
 
@@ -192,7 +243,7 @@ body {
 
   <p class="subtitle">
     Select a province, district and local level to find
-    banks operating in that location.
+    banks, branch addresses and contact numbers.
   </p>
 
   <!-- Province -->
@@ -257,7 +308,7 @@ body {
     </div>
 
     <h3 class="bank-heading">
-      Banks in this Local Level
+      Bank Branches in this Local Level
       <span class="bank-count" id="bankCount"></span>
     </h3>
 
@@ -269,6 +320,10 @@ body {
 
 <script>
 
+// =====================================
+// LOCATION DATA
+// =====================================
+
 let locationData = [];
 
 const provinceSelect = document.getElementById("province");
@@ -279,48 +334,293 @@ const result = document.getElementById("locationResult");
 const loading = document.getElementById("loadingMessage");
 const error = document.getElementById("errorMessage");
 
+// =====================================
+// DROPDOWN FUNCTIONS
+// =====================================
+
 function resetDropdown(select, message) {
+
   select.innerHTML = "";
 
   const option = document.createElement("option");
+
   option.value = "";
   option.textContent = message;
 
   select.appendChild(option);
+
   select.disabled = true;
+
 }
 
 function addOption(select, value, label) {
+
   const option = document.createElement("option");
+
   option.value = value;
   option.textContent = label;
+
   select.appendChild(option);
+
 }
 
-// Load external JSON
+function bilingual(en, ne) {
+
+  if (en && ne) {
+    return `${en} (${ne})`;
+  }
+
+  return en || ne || "Not available";
+
+}
+
+// =====================================
+// BANK DETAIL FUNCTION
+// =====================================
+
+function createDetail(icon, value, isPhone = false) {
+
+  const row = document.createElement("div");
+
+  row.className = "bank-detail";
+
+  const symbol = document.createElement("span");
+
+  symbol.className = "detail-icon";
+  symbol.textContent = icon;
+
+  const content = document.createElement("span");
+
+  if (value && String(value).trim() !== "") {
+
+    if (isPhone) {
+
+      const numbers = String(value)
+        .split(",")
+        .map(number => number.trim())
+        .filter(Boolean);
+
+      numbers.forEach((number, index) => {
+
+        if (index > 0) {
+          content.appendChild(
+            document.createTextNode(", ")
+          );
+        }
+
+        const link = document.createElement("a");
+
+        link.href = "tel:" + number.replace(/[^\d+]/g, "");
+        link.textContent = number;
+
+        content.appendChild(link);
+
+      });
+
+    } else {
+
+      content.textContent = value;
+
+    }
+
+  } else {
+
+    content.textContent = "Not available";
+    content.className = "missing-detail";
+
+  }
+
+  row.appendChild(symbol);
+  row.appendChild(content);
+
+  return row;
+
+}
+
+// =====================================
+// BANK CARD FUNCTION
+// =====================================
+
+function createBankCard(bank) {
+
+  const li = document.createElement("li");
+
+  // Support old JSON format:
+  // "banks": ["Nepal Bank Limited"]
+
+  if (typeof bank === "string") {
+
+    const name = document.createElement("div");
+
+    name.className = "bank-name";
+    name.textContent = bank;
+
+    li.appendChild(name);
+
+    return li;
+
+  }
+
+  // Support object-based JSON format
+
+  if (!bank || typeof bank !== "object") {
+    return li;
+  }
+
+  // Detect bank name from different field names
+
+  const bankName =
+    bank.bank_name ||
+    bank.name ||
+    bank.name_en ||
+    bank.bank ||
+    "Bank name not available";
+
+  const branchName =
+    bank.branch_name ||
+    bank.branch ||
+    "";
+
+  // Bank name
+
+  const name = document.createElement("div");
+
+  name.className = "bank-name";
+  name.textContent = bankName;
+
+  li.appendChild(name);
+
+  // Branch name
+
+  if (branchName) {
+
+    const branch = document.createElement("div");
+
+    branch.className = "branch-name";
+    branch.textContent = branchName;
+
+    li.appendChild(branch);
+
+  }
+
+  // Address
+
+  li.appendChild(
+    createDetail(
+      "📍",
+      bank.address || bank.branch_address
+    )
+  );
+
+  // Phone
+
+  li.appendChild(
+    createDetail(
+      "☎",
+      bank.phone || bank.contact || bank.phone_number,
+      true
+    )
+  );
+
+  return li;
+
+}
+
+// =====================================
+// DISPLAY BANKS
+// =====================================
+
+function displayBanks(banks) {
+
+  const bankContainer =
+    document.getElementById("resultBanks");
+
+  bankContainer.replaceChildren();
+
+  banks = Array.isArray(banks) ? banks : [];
+
+  document.getElementById("bankCount").textContent =
+    `(${banks.length} branches)`;
+
+  if (banks.length === 0) {
+
+    const message = document.createElement("div");
+
+    message.className = "no-banks";
+
+    message.textContent =
+      "No bank information available for this local level.";
+
+    bankContainer.appendChild(message);
+
+    return;
+
+  }
+
+  const bankList = document.createElement("ul");
+
+  bankList.className = "bank-list";
+
+  banks.forEach(bank => {
+
+    const card = createBankCard(bank);
+
+    bankList.appendChild(card);
+
+  });
+
+  bankContainer.appendChild(bankList);
+
+}
+
+// =====================================
+// LOAD EXTERNAL JSON
+// =====================================
+
 async function loadLocations() {
 
   try {
 
     loading.textContent = "Loading location data...";
 
-    const response = await fetch("/js/nepal-location.json");
+    error.textContent = "";
+
+    const response = await fetch(
+      "https://shyamkumarkc20.com.np/js/nepal-location.json"
+    );
 
     if (!response.ok) {
-      throw new Error("Unable to load location JSON.");
+
+      throw new Error(
+        "Unable to load location JSON. HTTP " + response.status
+      );
+
     }
 
     locationData = await response.json();
 
-    provinceSelect.innerHTML =
-      '<option value="">Select Province</option>';
+    if (!Array.isArray(locationData)) {
+
+      throw new Error(
+        "Invalid JSON format. Expected a province array."
+      );
+
+    }
+
+    provinceSelect.innerHTML = "";
+
+    addOption(
+      provinceSelect,
+      "",
+      "Select Province"
+    );
 
     locationData.forEach((province, index) => {
 
       addOption(
         provinceSelect,
         index,
-        province.name_en + " (" + province.name_ne + ")"
+        bilingual(province.name_en, province.name_ne)
       );
 
     });
@@ -330,30 +630,48 @@ async function loadLocations() {
   } catch (err) {
 
     loading.textContent = "";
+
     error.textContent = err.message;
+
+    console.error("Location loading error:", err);
 
   }
 
 }
 
-// Province selection
+// =====================================
+// PROVINCE SELECTION
+// =====================================
+
 provinceSelect.addEventListener("change", function() {
 
-  resetDropdown(districtSelect, "Select District");
-  resetDropdown(localSelect, "Select Local Level");
+  resetDropdown(
+    districtSelect,
+    "Select District"
+  );
+
+  resetDropdown(
+    localSelect,
+    "Select Local Level"
+  );
 
   result.style.display = "none";
 
   if (this.value === "") return;
 
-  const province = locationData[this.value];
+  const province =
+    locationData[Number(this.value)];
+
+  if (!province || !Array.isArray(province.districts)) {
+    return;
+  }
 
   province.districts.forEach((district, index) => {
 
     addOption(
       districtSelect,
       index,
-      district.name_en + " (" + district.name_ne + ")"
+      bilingual(district.name_en, district.name_ne)
     );
 
   });
@@ -362,25 +680,37 @@ provinceSelect.addEventListener("change", function() {
 
 });
 
-// District selection
+// =====================================
+// DISTRICT SELECTION
+// =====================================
+
 districtSelect.addEventListener("change", function() {
 
-  resetDropdown(localSelect, "Select Local Level");
+  resetDropdown(
+    localSelect,
+    "Select Local Level"
+  );
 
   result.style.display = "none";
 
   if (this.value === "") return;
 
-  const province = locationData[provinceSelect.value];
+  const province =
+    locationData[Number(provinceSelect.value)];
 
-  const district = province.districts[this.value];
+  const district =
+    province?.districts?.[Number(this.value)];
+
+  if (!district || !Array.isArray(district.local_levels)) {
+    return;
+  }
 
   district.local_levels.forEach((local, index) => {
 
     addOption(
       localSelect,
       index,
-      local.name_en + " (" + local.name_ne + ")"
+      bilingual(local.name_en, local.name_ne)
     );
 
   });
@@ -389,82 +719,55 @@ districtSelect.addEventListener("change", function() {
 
 });
 
-// Local level selection
+// =====================================
+// LOCAL LEVEL SELECTION
+// =====================================
+
 localSelect.addEventListener("change", function() {
 
   result.style.display = "none";
 
   if (this.value === "") return;
 
-  const province = locationData[provinceSelect.value];
+  const province =
+    locationData[Number(provinceSelect.value)];
 
-  const district = province.districts[districtSelect.value];
+  const district =
+    province?.districts?.[Number(districtSelect.value)];
 
-  const local = district.local_levels[this.value];
+  const local =
+    district?.local_levels?.[Number(this.value)];
+
+  if (!local) return;
 
   // Location information
+
   document.getElementById("resultProvince").textContent =
-    province.name_en + " (" + province.name_ne + ")";
+    bilingual(province.name_en, province.name_ne);
 
   document.getElementById("resultDistrict").textContent =
-    district.name_en + " (" + district.name_ne + ")";
+    bilingual(district.name_en, district.name_ne);
 
   document.getElementById("resultLocal").textContent =
-    local.name_en + " (" + local.name_ne + ")";
+    bilingual(local.name_en, local.name_ne);
 
   document.getElementById("resultType").textContent =
-    (local.type_en || "Not available") +
-    (local.type_ne ? " (" + local.type_ne + ")" : "");
+    bilingual(local.type_en, local.type_ne);
 
   document.getElementById("resultWards").textContent =
     local.ward_count ?? "Not available";
 
   // Bank information
-  const bankContainer = document.getElementById("resultBanks");
 
-  const banks = Array.isArray(local.banks) ? local.banks : [];
-
-  document.getElementById("bankCount").textContent =
-    "(" + banks.length + ")";
-
-  bankContainer.innerHTML = "";
-
-  if (banks.length > 0) {
-
-    const bankList = document.createElement("ul");
-
-    bankList.className = "bank-list";
-
-    banks.forEach(bank => {
-
-      const li = document.createElement("li");
-
-      // Supports both simple bank names and bank objects
-      li.textContent = typeof bank === "string"
-        ? bank
-        : bank.name_en || bank.name || "Unnamed bank";
-
-      bankList.appendChild(li);
-
-    });
-
-    bankContainer.appendChild(bankList);
-
-  } else {
-
-    const message = document.createElement("div");
-
-    message.className = "no-banks";
-
-    message.textContent = "No bank information available for this local level.";
-
-    bankContainer.appendChild(message);
-
-  }
+  displayBanks(local.banks);
 
   result.style.display = "block";
 
 });
+
+// =====================================
+// INITIALIZE
+// =====================================
 
 loadLocations();
 
