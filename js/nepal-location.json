@@ -1,5 +1,4 @@
 
-
 [
   {
     "name_en": "Bagmati Province",
@@ -24,8 +23,6 @@
               "Nepal Investment Mega Bank Limited",
               "Rastriya Banijya Bank Limited",
               "Sindhu Bikas Bank Limited"
-              
-              
             ]
           },
           {
@@ -42,7 +39,6 @@
               "Nepal Investment Mega Bank Limited",
               "Rastriya Banijya Bank Limited",
               "Sindhu Bikas Bank Limited"
-                     
             ]
           },
           {
@@ -51,9 +47,8 @@
             "type_en": "Rural Municipality",
             "type_ne": "गाउँपालिका",
             "ward_count": 12,
-             "banks": [
-              "NIC Asia Bank Limited",
-              
+            "banks": [
+              "NIC Asia Bank Limited"
             ]
           },
           {
@@ -61,7 +56,8 @@
             "name_ne": "बलेफी गाउँपालिका",
             "type_en": "Rural Municipality",
             "type_ne": "गाउँपालिका",
-            "ward_count": 
+            "ward_count": 8,
+            "banks": []
           }
         ]
       },
@@ -74,52 +70,57 @@
             "name_ne": "काठमाडौँ महानगरपालिका",
             "type_en": "Metropolitan City",
             "type_ne": "महानगरपालिका",
-            "ward_count": 32
+            "ward_count": 32,
+            "banks": []
           },
           {
             "name_en": "Kirtipur Municipality",
             "name_ne": "कीर्तिपुर नगरपालिका",
             "type_en": "Municipality",
             "type_ne": "नगरपालिका",
-            "ward_count": 10
+            "ward_count": 10,
+            "banks": []
           }
         ]
-      }
-    ]
-  },
-  {
+      },
+      {
         "name_en": "Bhaktapur",
-        "name_ne": "काठमाडौँ",
+        "name_ne": "भक्तपुर",
         "local_levels": [
           {
             "name_en": "Bhaktapur Municipality",
-            "name_ne": " नगरपालिका",
+            "name_ne": "भक्तपुर नगरपालिका",
             "type_en": "Municipality",
             "type_ne": "नगरपालिका",
-            "ward_count": 
+            "ward_count": 10,
+            "banks": []
           },
           {
             "name_en": "Changu Narayan Municipality",
-            "name_ne": " नगरपालिका",
+            "name_ne": "चाँगुनारायण नगरपालिका",
             "type_en": "Municipality",
             "type_ne": "नगरपालिका",
-            "ward_count": 9
+            "ward_count": 9,
+            "banks": []
           },
           {
-            "name_en": "SuryabinayaK Municipality",
-            "name_ne": " नगरपालिका",
+            "name_en": "Suryabinayak Municipality",
+            "name_ne": "सूर्यविनायक नगरपालिका",
             "type_en": "Municipality",
             "type_ne": "नगरपालिका",
-            "ward_count": 11
+            "ward_count": 10,
+            "banks": []
           },
           {
             "name_en": "Madhyapur Thimi Municipality",
-            "name_ne": " नगरपालिका",
+            "name_ne": "मध्यपुर थिमि नगरपालिका",
             "type_en": "Municipality",
             "type_ne": "नगरपालिका",
-            "ward_count": 
+            "ward_count": 9,
+            "banks": []
           }
         ]
       }
     ]
- 
+  }
+]
