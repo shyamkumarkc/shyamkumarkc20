@@ -387,7 +387,7 @@
     "Capacity": "22.100",
     "Commissioned": "2013",
     "Owner": "Mountain Hydro Nepal Limited",
-    "": "[17][18]"
+    "": ""
   },
   {
     "SNo": "40",
@@ -437,7 +437,7 @@
     "Capacity": "20.000",
     "Commissioned": "2021",
     "Owner": "Modi Energy Pvt. Ltd",
-    "": "[17]"
+    "": ""
   },
   {
     "SNo": "45",
@@ -477,7 +477,7 @@
     "Capacity": "15.000",
     "Commissioned": "1979",
     "Owner": "NEA",
-    "": "[12]"
+    "": ""
   },
   {
     "SNo": "49",
@@ -507,7 +507,7 @@
     "Capacity": "14.800",
     "Commissioned": "2000",
     "Owner": "NEA",
-    "": "[12]"
+    "": ""
   },
   {
     "SNo": "52",
@@ -537,7 +537,7 @@
     "Capacity": "14.100",
     "Commissioned": "1984",
     "Owner": "NEA",
-    "": "[12]"
+    "": ""
   },
   {
     "SNo": "55",
@@ -557,7 +557,7 @@
     "Capacity": "14.000",
     "Commissioned": "2019[19]",
     "Owner": "NEA",
-    "": "[20]"
+    "": ""
   },
   {
     "SNo": "",
@@ -666,7 +666,7 @@
     "Location": "Bajhang, Sunikot",
     "Capacity": "11.050",
     "Commissioned": "2022",
-    "Owner": "Omega EnergyDeveloper Pvt. Ltd",
+    "Owner": "Omega Energy Developer Pvt. Ltd",
     "": ""
   },
   {
@@ -707,7 +707,7 @@
     "Capacity": "10.050",
     "Commissioned": "1972",
     "Owner": "NEA",
-    "": "[12]"
+    "": ""
   },
   {
     "SNo": "71",
@@ -757,7 +757,7 @@
     "Capacity": "9.900",
     "Commissioned": "2015",
     "Owner": "Rairang Hydropower Development Company Ltd",
-    "": "[17]"
+    "": ""
   },
   {
     "SNo": "76",
@@ -766,7 +766,7 @@
     "Location": "Taplejung",
     "Capacity": "9.700",
     "Commissioned": "2024",
-    "Owner": "Ingwa Hydopower Ltd.",
+    "Owner": "Ingwa Hydropower Ltd.",
     "": ""
   },
   {
@@ -786,7 +786,7 @@
     "Location": "Namsaling, Soyang, Goduk (Ilam)",
     "Capacity": "9.510",
     "Commissioned": "2021",
-    "Owner": "Samling Power company Pvt. Ltd",
+    "Owner": "Samling Power Company Pvt. Ltd",
     "": ""
   },
   {
@@ -826,8 +826,8 @@
     "Location": "Kaski District",
     "Capacity": "8.800",
     "Commissioned": "2019",
-    "Owner": "Bindhabasini Hydropower Development Company Pvt. Ltd",
-    "": "[17]"
+    "Owner": "Bindhabasini Hydropower Development Company Pvt. Ltd.",
+    "": ""
   },
   {
     "SNo": "83",
@@ -887,7 +887,7 @@
     "Capacity": "8.000",
     "Commissioned": "2019",
     "Owner": "Api Power Company Ltd.",
-    "": "[17]"
+    "": ""
   },
   {
     "SNo": "89",
@@ -1016,7 +1016,7 @@
     "Location": "Chankhu (Dolakha)",
     "Capacity": "7.000",
     "Commissioned": "2023",
-    "Owner": "Makar Jitumaya Hudropower Pvt. Ltd.",
+    "Owner": "Makar Jitumaya Hydropower Pvt. Ltd.",
     "": ""
   },
   {
@@ -1317,7 +1317,7 @@
     "Capacity": "4.00",
     "Commissioned": "2006",
     "Owner": "Khudi Hydropower Limited",
-    "": "[10]"
+    "": ""
   },
   {
     "SNo": "133",
@@ -1346,7 +1346,7 @@
     "Location": "Bansar, Faleni (Lamjung)",
     "Capacity": "4.00",
     "Commissioned": "2021",
-    "Owner": "Chhyandi Hysropower Ltd",
+    "Owner": "Chhyandi Hydropower Ltd",
     "": ""
   },
   {
@@ -1377,7 +1377,7 @@
     "Capacity": "3.52",
     "Commissioned": "2013",
     "Owner": "Nepal Hydro Developer Limited",
-    "": "[21]"
+    "": ""
   },
   {
     "SNo": "139",
@@ -1687,6 +1687,6 @@
     "Capacity": "0.64",
     "Commissioned": "1934",
     "Owner": "Nepal Electricity Authority",
-    "": "[22]"
+    "": ""
   }
 ]
